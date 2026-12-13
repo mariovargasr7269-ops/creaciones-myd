@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#4A9B8E">
-<meta name="description" content="Creaciones MyD · Impresión 3D FDM y diseño personalizado. Piezas únicas, regalos personalizados, prototipos y repuestos a tu medida. Calidad y creatividad en cada impresión.">
+<meta name="description" content="Creaciones MyD · Impresión 3D FDM y diseño personalizado en Isla de Margarita, Venezuela. Piezas únicas, regalos, etiquetas NFC, repuestos y prototipos técnicos a medida.">
 <meta name="author" content="Creaciones MyD">
-<meta name="keywords" content="impresión 3D, FDM, piezas personalizadas, regalos personalizados, prototipos 3D, Venezuela, Creaciones MyD, diseño 3D">
+<meta name="keywords" content="impresión 3D, FDM, piezas personalizadas, repuestos 3D, prototipos, etiquetas NFC, Isla de Margarita, Nueva Esparta, Venezuela, Creaciones MyD">
 <meta name="robots" content="index, follow">
 
 <title>Creaciones MyD · Impresión 3D & Diseño Personalizado</title>
@@ -18,134 +18,290 @@
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <link rel="shortcut icon" href="favicon.ico">
 
-<!-- Open Graph (WhatsApp / Facebook / Telegram) -->
+<!-- Open Graph (Vista previa en WhatsApp / Instagram / Telegram) -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Creaciones MyD">
 <meta property="og:title" content="Creaciones MyD · Impresión 3D & Diseño Personalizado">
-<meta property="og:description" content="Piezas únicas, regalos personalizados, prototipos y repuestos a tu medida. Calidad y creatividad en cada impresión 3D.">
-<meta property="og:url" content="https://creacionesmyd.vercel.app">
-<meta property="og:image" content="https://creacionesmyd.vercel.app/og-image.png">
-<meta property="og:image:secure_url" content="https://creacionesmyd.vercel.app/og-image.png">
+<meta property="og:description" content="Piezas personalizadas, regalos únicos, repuestos técnicos y prototipos a tu medida. Hecho en Isla de Margarita con envíos a toda Venezuela.">
+<meta property="og:url" content="https://creaciones-myd.vercel.app/">
+<meta property="og:image" content="https://creaciones-myd.vercel.app/og-image.png">
+<meta property="og:image:secure_url" content="https://creaciones-myd.vercel.app/og-image.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Logo de Creaciones MyD - Impresión 3D & Diseño">
 <meta property="og:locale" content="es_VE">
-<meta property="og:locale:alternate" content="es_ES">
-<meta property="og:locale:alternate" content="es_MX">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Creaciones MyD · Impresión 3D & Diseño Personalizado">
-<meta name="twitter:description" content="Piezas únicas, regalos personalizados y prototipos a tu medida. Calidad y creatividad en cada impresión 3D.">
-<meta name="twitter:image" content="https://creacionesmyd.vercel.app/og-image.png">
-<meta name="twitter:image:alt" content="Creaciones MyD - Impresión 3D">
+<meta name="twitter:description" content="Piezas personalizadas, repuestos técnicos y prototipos a tu medida. Impresión 3D en Margarita y toda Venezuela.">
+<meta name="twitter:image" content="https://creaciones-myd.vercel.app/og-image.png">
 
-<!-- ===== CONFIGURA AQUÍ TUS DATOS =====
-     Reemplaza los valores de estos JS variables con tus datos reales -->
+<!-- =========================================================================
+     1. CONFIGURACIÓN GENERAL DE TU NEGOCIO (EDITA SOLO LO QUE ESTÁ ENTRE COMILLAS)
+     ========================================================================= -->
 <script>
 window.MYD = {
-  telefono: '+58 424-8591670',           // ← tu número real
-  telefonoLink: '584248591670',          // ← solo dígitos, sin + ni espacios
-  whatsapp: '584248591670',              // ← tu WhatsApp (solo dígitos)
-  email: 'creacionesmyd6972@gmail.com',  // ← tu email
-  instagram: 'creacionesmyd_',          // ← tu usuario de Instagram (sin @)
-  facebook: '00000',            // ← tu página de Facebook
-  tiktok: 'creacionesmyd7',             // ← tu usuario de TikTok
-  direccion: 'Nueva Esparta, Venezuela',      // ← tu ubicación
+  telefono: '+58 424-8591670',
+  telefonoLink: '584248591670',
+  whatsapp: '584248591670',
+  email: 'creacionesmyd6972@gmail.com',
+  instagram: 'creacionesmyd_',          // Sin @
+  tiktok: 'creacionesmyd7',             // Sin @
+  facebook: '',                         // ← Cuando crees Facebook, escribe aquí tu usuario (ej: 'creacionesmyd') y aparecerá solo el botón
+  catalogoPDF: 'catalogo-creaciones-myd.pdf', // ← Nombre exacto del PDF que subirás a la carpeta principal de GitHub
+  direccion: 'Isla de Margarita, Nueva Esparta',
   horarios: 'Lun a Vie: 9am - 6pm · Sáb: 9am - 2pm'
 };
+
+/* =========================================================================
+   2. PRODUCTOS DESTACADOS DEL CATÁLOGO (EDITA FOTOS, NOMBRES Y PRECIOS AQUÍ)
+   =========================================================================
+   - cat: 'tendencias' | 'personalizados' | 'tecnicas' | 'automotriz' | 'proximamente'
+   - tag: 'hot' (Naranja) | 'new' (Turquesa) | '' (Sin etiqueta)
+   - img: Ruta de tu foto en la carpeta img/ (ej: 'img/llavero_1.jpg')
+   - price: Número en USD (ej: 5) o 0 si quieres que diga "A medida"
+   - old: Precio anterior tachado (opcional, deja '' si no hay oferta)
+*/
+window.MYD_PRODUCTOS = [
+  // --- EN TENDENCIA ---
+  {
+    cat: 'tendencias',
+    tag: 'hot',
+    tagTxt: 'En tendencia',
+    img: 'img/tendencia_1.jpg',
+    name: 'Figura Coleccionable Grogu',
+    desc: 'Impresión de alta resolución con acabado detallado. Ideal para escritorios, vitrinas y regalos para fans.',
+    price: 18,
+    old: ''
+  },
+  {
+    cat: 'tendencias',
+    tag: 'hot',
+    tagTxt: 'Top ventas',
+    img: 'img/dragon_1.jpg',
+    name: 'Dragón Articulado Multicolor',
+    desc: 'Cuerpo totalmente flexible impreso en una sola pieza sin uniones. Acabado bicolor vibrante.',
+    price: 15,
+    old: ''
+  },
+  // --- PERSONALIZADOS Y REGALOS ---
+  {
+    cat: 'personalizados',
+    tag: 'new',
+    tagTxt: 'Personalizable',
+    img: 'img/llavero_2.jpg',
+    name: 'Llaveros con Nombre / Logo / NFC',
+    desc: 'Llaveros personalizados a varios colores para regalos, marcas, colegios o con chip NFC integrado.',
+    price: 3,
+    old: ''
+  },
+  {
+    cat: 'personalizados',
+    tag: '',
+    tagTxt: '',
+    img: 'img/llavero_1.jpg',
+    name: 'Llavero Articulado Flexi',
+    desc: 'Diseños articulados divertidos y resistentes en colores variados. Excelente detalle para regalar.',
+    price: 4,
+    old: ''
+  },
+  {
+    cat: 'personalizados',
+    tag: 'new',
+    tagTxt: 'Decoración',
+    img: 'img/maceta_1.jpg',
+    name: 'Maceta Geométrica Minimalista',
+    desc: 'Diseño moderno para suculentas y plantas de interior. Disponible en múltiples colores y tamaños.',
+    price: 10,
+    old: ''
+  },
+  {
+    cat: 'personalizados',
+    tag: '',
+    tagTxt: '',
+    img: 'img/religion_3.jpg',
+    name: 'Imágenes Religiosas en Relieve / 3D',
+    desc: 'Piezas devocionales con acabados especiales (dorado, mármol, perlado) para altar u obsequio.',
+    price: 20,
+    old: ''
+  },
+  // --- PIEZAS TÉCNICAS Y ALTA RESISTENCIA ---
+  {
+    cat: 'tecnicas',
+    tag: 'new',
+    tagTxt: 'Alta Resistencia',
+    img: 'img/hogar_1.jpg',
+    name: 'Soportes y Organizadores a Medida',
+    desc: 'Piezas funcionales diseñadas para escritorio, taller, routers, cámaras o herramientas en PLA+ / PETG.',
+    price: 12,
+    old: ''
+  },
+  {
+    cat: 'tecnicas',
+    tag: '',
+    tagTxt: '',
+    img: 'img/hogar_3.jpg',
+    name: 'Engranajes, Tapas y Repuestos Hogar',
+    desc: 'Fabricación de piezas plásticas rotas o descontinuadas para electrodomésticos, bombas y equipos.',
+    price: 0, // 0 mostrará "Cotizar según pieza"
+    old: ''
+  },
+  // --- AUTOMOTRIZ ---
+  {
+    cat: 'automotriz',
+    tag: 'hot',
+    tagTxt: 'PETG / ABS',
+    img: 'img/hogar_2.jpg',
+    name: 'Bases, Consolas y Clips Automotrices',
+    desc: 'Soportes para radios, pantallas, consolas y clips interiores fabricados en materiales resistentes al calor.',
+    price: 0,
+    old: ''
+  },
+  // --- PRÓXIMAMENTE ---
+  {
+    cat: 'proximamente',
+    tag: 'new',
+    tagTxt: 'Próximamente',
+    img: 'img/tendencia_2.jpg',
+    name: 'Lámparas LED Litofanía Personalizadas',
+    desc: 'Lámparas iluminadas con tus fotos favoritas o logotipos de negocio en alto relieve. ¡Muy pronto!',
+    price: 0,
+    old: ''
+  }
+];
+
+/* =========================================================================
+   3. VITRINA "EN EL TALLER" (FOTOS REALES Y VIDEOS CORTOS DEL DÍA A DÍA)
+   =========================================================================
+   - tipo: 'foto' (para .jpg / .png) o 'video' (para .mp4 cortos)
+   - archivo: Ruta dentro de la carpeta img/ (ej: 'img/trabajo_1.jpg' o 'img/proceso_1.mp4')
+   - titulo: Texto corto que describe la pieza o impresión
+   - tag: Etiqueta pequeña (ej: 'Recién impreso', 'En proceso', 'Pedido entregado')
+*/
+window.MYD_TALLER = [
+  {
+    tipo: 'foto',
+    archivo: 'img/dragon_1.jpg',
+    titulo: 'Acabado multicolor en cama texturizada',
+    tag: 'Recién impreso'
+  },
+  {
+    tipo: 'foto',
+    archivo: 'img/llavero_2.jpg',
+    titulo: 'Llaveros personalizados en lote',
+    tag: 'Pedido entregado'
+  },
+  {
+    tipo: 'foto',
+    archivo: 'img/maceta_3.jpg',
+    titulo: 'Maceta facetada de alta precisión',
+    tag: 'Decoración 3D'
+  },
+  {
+    tipo: 'foto',
+    archivo: 'img/religion_1.jpg',
+    titulo: 'Detalle fino en capa de 0.12 mm',
+    tag: 'Acabado premium'
+  }
+];
 </script>
 
 <style>
 :root{
-  /* === Paleta basada en tu logo === */
-  --teal:#4A9B8E;        /* Color primario del logo */
+  /* === Paleta oficial de Creaciones MyD === */
+  --teal:#4A9B8E;
   --teal-dark:#3D7A70;
   --teal-light:#5BAFA0;
   --teal-pale:#E4F5F2;
-  --purple:#B528A0;      /* Acento morado del logo */
+  --purple:#B528A0;
   --purple-dark:#8E1F7E;
-  --orange:#E87A3F;      /* Acento naranja del logo */
+  --orange:#E87A3F;
   --orange-light:#F08A4D;
   --orange-pale:#FFF0E6;
   --green-water:#6DBFB0;
+
   /* === Neutros === */
-  --bg:#F7F5F2;          /* Crema cálido (fondo) */
+  --bg:#F7F5F2;
   --bg-alt:#FFFFFF;
   --card:#FFFFFF;
   --txt:#1F2937;
   --txt-soft:#4B5563;
   --mut:#6B7280;
   --line:#E5E7EB;
-  /* === Efectos === */
+
+  /* === Efectos y Degradados === */
   --r:20px;
   --r-sm:14px;
   --r-lg:28px;
   --shadow-sm:0 2px 8px rgba(74,155,142,.08);
   --shadow:0 8px 24px rgba(74,155,142,.12);
   --shadow-lg:0 20px 50px rgba(74,155,142,.18);
-  --shadow-purple:0 8px 24px rgba(181,40,160,.18);
-  --shadow-orange:0 8px 24px rgba(232,122,63,.2);
-  /* === Degradados intensificados (sin desaparecer el color base) === */
-  /* Degradado principal: teal metálico → verde agua (más profundo y vibrante) */
+  --shadow-orange:0 8px 24px rgba(232,122,63,.22);
+
   --gradient-main:linear-gradient(135deg,#3D7A70 0%,#4A9B8E 25%,#5BAFA0 55%,#6DBFB0 80%,#8DD3C5 100%);
-  /* Degradado cálido: naranja → morado (más dramatic) */
   --gradient-warm:linear-gradient(135deg,#E87A3F 0%,#EC6090 35%,#B528A0 70%,#8E1F7E 100%);
-  /* Degradado mixto: teal → naranja → morado (completo del logo) */
   --gradient-mix:linear-gradient(135deg,#4A9B8E 0%,#5BAFA0 20%,#E87A3F 50%,#B528A0 80%,#8E1F7E 100%);
-  /* Degradado hero (más vibrante, con 5 paradas de color) */
   --gradient-hero:linear-gradient(135deg,#3D7A70 0%,#4A9B8E 20%,#6DBFB0 35%,#E87A3F 65%,#B528A0 90%,#8E1F7E 100%);
-  /* Degradado para botones hover */
-  --gradient-btn-hover:linear-gradient(135deg,#5BAFA0 0%,#6DBFB0 50%,#E87A3F 100%);
-  --glass-bg:linear-gradient(135deg,rgba(255,255,255,.85),rgba(244,255,252,.65));
+  --glass-bg:linear-gradient(135deg,rgba(255,255,255,.88),rgba(244,255,252,.72));
 }
+
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html{scroll-behavior:smooth}
 body{
   background:var(--bg);
   color:var(--txt);
   font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif;
-  font-size:17px;line-height:1.6;
+  font-size:16px;line-height:1.6;
   overflow-x:hidden;
 }
 a{color:var(--teal-dark);text-decoration:none;transition:color .2s}
-a:hover{color:var(--orange)}
-img{max-width:100%;display:block}
+img,video{max-width:100%;display:block}
 
-/* === NAVBAR === */
+/* === NAVBAR COMPACTA Y RESPONSIVE === */
 .nav{
   position:fixed;top:0;left:0;right:0;z-index:100;
-  background:rgba(255,255,255,.92);
+  background:rgba(255,255,255,.94);
   -webkit-backdrop-filter:blur(16px) saturate(180%);
   backdrop-filter:blur(16px) saturate(180%);
   border-bottom:1px solid rgba(74,155,142,.15);
   transition:box-shadow .3s;
 }
-.nav.scrolled{box-shadow:0 4px 20px rgba(74,155,142,.1)}
+.nav.scrolled{box-shadow:0 4px 20px rgba(74,155,142,.12)}
 .nav-inner{
   max-width:1280px;margin:0 auto;
   display:flex;align-items:center;justify-content:space-between;
-  padding:14px 24px;
+  padding:10px 20px;gap:10px;
 }
-.nav .brand{display:flex;align-items:center;gap:14px}
-.nav .brand img{width:48px;height:48px;border-radius:50%;box-shadow:0 4px 12px rgba(74,155,142,.25)}
-.nav .brand-txt b{font-size:18px;font-weight:800;color:var(--txt);display:block;line-height:1.1}
-.nav .brand-txt small{font-size:12px;color:var(--teal);font-weight:700;letter-spacing:.05em;text-transform:uppercase}
-.nav .links{display:flex;align-items:center;gap:8px}
+.nav .brand{display:flex;align-items:center;gap:10px;min-width:0}
+.nav .brand img{width:42px;height:42px;border-radius:50%;flex-shrink:0;box-shadow:0 3px 10px rgba(74,155,142,.25)}
+.nav .brand-txt{min-width:0}
+.nav .brand-txt b{font-size:17px;font-weight:800;color:var(--txt);display:block;line-height:1.15;white-space:nowrap}
+.nav .brand-txt small{font-size:11px;color:var(--teal);font-weight:700;letter-spacing:.04em;text-transform:uppercase;display:block;white-space:nowrap}
+.nav .links{display:flex;align-items:center;gap:4px}
 .nav .links a{
-  padding:9px 14px;border-radius:10px;font-weight:600;font-size:15px;
+  padding:8px 12px;border-radius:10px;font-weight:600;font-size:14.5px;
   color:var(--txt-soft);transition:all .2s;
 }
 .nav .links a:hover{background:var(--teal-pale);color:var(--teal-dark)}
-.nav .cta{display:flex;gap:10px;align-items:center}
-.nav .burger{display:none;background:none;border:none;cursor:pointer;padding:8px}
-.nav .burger span{display:block;width:24px;height:2px;background:var(--txt);margin:5px 0;transition:.3s}
+.nav .cta{display:flex;gap:8px;align-items:center;flex-shrink:0}
+.nav .btn-nav-consultar{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:9px 16px;border-radius:99px;
+  background:var(--gradient-main);color:#fff;
+  font-size:14px;font-weight:700;white-space:nowrap;
+  box-shadow:0 4px 12px rgba(74,155,142,.28);
+  transition:transform .2s,box-shadow .2s;
+}
+.nav .btn-nav-consultar:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(74,155,142,.38);color:#fff}
+.nav .burger{display:none;background:none;border:none;cursor:pointer;padding:6px;flex-shrink:0}
+.nav .burger span{display:block;width:22px;height:2.5px;background:var(--txt);margin:4px 0;border-radius:2px;transition:.3s}
 
-/* === HERO === */
+/* === HERO CON ANIMACIÓN ORIGINAL === */
 .hero{
   position:relative;
-  padding:140px 24px 100px;
+  padding:125px 24px 120px;
   overflow:hidden;
   background:var(--gradient-hero);
   background-size:200% 200%;
@@ -157,95 +313,91 @@ img{max-width:100%;display:block}
   100%{background-position:0% 50%}
 }
 .hero::before{
-  /* Onda blanca en la parte inferior (estilo del logo) */
-  content:'';position:absolute;bottom:-1px;left:0;right:0;height:120px;
+  content:'';position:absolute;bottom:-1px;left:0;right:0;height:95px;
   background:var(--bg);
   -webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'><path d='M0,60 C320,120 480,0 720,40 C960,80 1120,10 1440,50 L1440,120 L0,120 Z' fill='%23fff'/></svg>") no-repeat center bottom / 100% 100%;
   mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'><path d='M0,60 C320,120 480,0 720,40 C960,80 1120,10 1440,50 L1440,120 L0,120 Z' fill='%23fff'/></svg>") no-repeat center bottom / 100% 100%;
 }
 .hero-inner{
   position:relative;max-width:1280px;margin:0 auto;
-  display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center;
-  color:#fff;
+  display:grid;grid-template-columns:1.15fr 0.85fr;gap:48px;align-items:center;
+  color:#fff;z-index:2;
 }
 .hero .badge{
   display:inline-flex;align-items:center;gap:8px;
   background:rgba(255,255,255,.22);
   -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
   border:1.5px solid rgba(255,255,255,.35);
-  padding:8px 16px;border-radius:99px;
-  font-size:13px;font-weight:700;letter-spacing:.05em;
-  margin-bottom:24px;
+  padding:7px 15px;border-radius:99px;
+  font-size:13px;font-weight:700;letter-spacing:.04em;
+  margin-bottom:18px;
 }
 .hero h1{
-  font-size:clamp(34px,5vw,56px);
-  line-height:1.1;margin-bottom:20px;font-weight:900;letter-spacing:-0.02em;
+  font-size:clamp(30px,4.8vw,54px);
+  line-height:1.12;margin-bottom:16px;font-weight:900;letter-spacing:-0.02em;
   text-shadow:0 4px 24px rgba(0,0,0,.15);
 }
 .hero .lead{
-  font-size:clamp(17px,2vw,20px);
-  opacity:.95;margin-bottom:32px;line-height:1.5;max-width:580px;
+  font-size:clamp(16px,1.9vw,19px);
+  opacity:.96;margin-bottom:26px;line-height:1.55;max-width:590px;
 }
-.hero .actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px}
-.hero .stats{display:flex;gap:36px;flex-wrap:wrap}
-.hero .stat b{font-size:32px;display:block;line-height:1;font-weight:900;text-shadow:0 2px 8px rgba(0,0,0,.2)}
-.hero .stat small{font-size:13px;opacity:.9;font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:32px}
+.hero .stats{display:flex;gap:28px;flex-wrap:wrap}
+.hero .stat b{font-size:28px;display:block;line-height:1.05;font-weight:900;text-shadow:0 2px 8px rgba(0,0,0,.2)}
+.hero .stat small{font-size:12px;opacity:.92;font-weight:600;text-transform:uppercase;letter-spacing:.05em}
 
-/* Phone mockup con logo */
 .hero .logo-mock{
   position:relative;
   display:flex;justify-content:center;align-items:center;
 }
 .hero .logo-circle{
-  width:min(420px,80%);aspect-ratio:1;
+  width:min(380px,78%);aspect-ratio:1;
   border-radius:50%;
   background:rgba(255,255,255,.18);
   -webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);
-  border:1.5px solid rgba(255,255,255,.3);
+  border:1.5px solid rgba(255,255,255,.35);
   display:flex;align-items:center;justify-content:center;
-  box-shadow:0 30px 80px rgba(0,0,0,.25);
+  box-shadow:0 25px 70px rgba(0,0,0,.25);
   position:relative;
 }
 .hero .logo-circle::before{
-  content:'';position:absolute;inset:-20px;border-radius:50%;
-  border:2px dashed rgba(255,255,255,.4);
+  content:'';position:absolute;inset:-16px;border-radius:50%;
+  border:2px dashed rgba(255,255,255,.45);
   animation:spin 30s linear infinite;
 }
 @keyframes spin{to{transform:rotate(360deg)}}
-.hero .logo-circle img{width:75%;height:75%;object-fit:contain;border-radius:50%;box-shadow:0 20px 40px rgba(0,0,0,.3)}
+.hero .logo-circle img{width:76%;height:76%;object-fit:contain;border-radius:50%;box-shadow:0 16px 36px rgba(0,0,0,.28)}
 
-/* Esferas decorativas flotantes (estilo logo) */
 .float-orb{
   position:absolute;border-radius:50%;
   box-shadow:0 8px 20px rgba(0,0,0,.2),inset 0 4px 12px rgba(255,255,255,.5);
 }
-.orb-1{width:60px;height:60px;background:var(--purple);top:10%;right:5%;animation:float 4s ease-in-out infinite}
-.orb-2{width:42px;height:42px;background:var(--orange);bottom:15%;left:0%;animation:float 3s ease-in-out infinite .5s}
-.orb-3{width:32px;height:32px;background:var(--green-water);top:60%;right:0%;animation:float 3.5s ease-in-out infinite 1s}
+.orb-1{width:54px;height:54px;background:var(--purple);top:8%;right:6%;animation:float 4s ease-in-out infinite}
+.orb-2{width:38px;height:38px;background:var(--orange);bottom:12%;left:4%;animation:float 3s ease-in-out infinite .5s}
+.orb-3{width:28px;height:28px;background:var(--green-water);top:60%;right:2%;animation:float 3.5s ease-in-out infinite 1s}
 @keyframes float{
   0%,100%{transform:translateY(0)}
-  50%{transform:translateY(-15px)}
+  50%{transform:translateY(-14px)}
 }
 
-/* === SECTION TITLE === */
+/* === ENCABEZADOS DE SECCIÓN === */
 .sec-head{
-  text-align:center;max-width:720px;margin:0 auto 56px;padding:0 24px;
+  text-align:center;max-width:740px;margin:0 auto 44px;padding:0 16px;
 }
 .sec-head .eyebrow{
-  display:inline-flex;align-items:center;gap:8px;
+  display:inline-flex;align-items:center;gap:6px;
   background:var(--teal-pale);color:var(--teal-dark);
   padding:6px 14px;border-radius:99px;
-  font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
-  margin-bottom:16px;
+  font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+  margin-bottom:14px;
 }
 .sec-head h2{
-  font-size:clamp(28px,4vw,42px);
-  margin-bottom:14px;font-weight:900;letter-spacing:-0.02em;line-height:1.15;color:var(--txt);
+  font-size:clamp(26px,4vw,40px);
+  margin-bottom:12px;font-weight:900;letter-spacing:-0.02em;line-height:1.15;color:var(--txt);
 }
-.sec-head p{color:var(--mut);font-size:17px;line-height:1.55}
+.sec-head p{color:var(--mut);font-size:16.5px;line-height:1.55}
 
-/* === SECTION GENERIC === */
-section{padding:100px 24px;position:relative}
+section{padding:84px 24px;position:relative}
 .container{max-width:1280px;margin:0 auto}
 
 /* === SERVICIOS === */
@@ -257,7 +409,7 @@ section{padding:100px 24px;position:relative}
   background:var(--card);
   border:1px solid var(--line);
   border-radius:var(--r);
-  padding:32px 28px;
+  padding:30px 26px;
   box-shadow:var(--shadow-sm);
   position:relative;overflow:hidden;
   transition:transform .25s,box-shadow .25s;
@@ -265,66 +417,77 @@ section{padding:100px 24px;position:relative}
 .scard::before{
   content:'';position:absolute;top:0;left:0;right:0;height:4px;
   background:var(--gradient-main);
-  background-size:200% 200%;
 }
-.scard:nth-child(2)::before{
-  background:var(--gradient-warm);
-  background-size:200% 200%;
-}
-.scard:nth-child(3)::before{
-  background:linear-gradient(135deg,var(--purple),var(--purple-dark),var(--orange));
-  background-size:200% 200%;
-}
-.scard:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.scard:nth-child(2)::before{background:var(--gradient-warm)}
+.scard:nth-child(3)::before{background:linear-gradient(135deg,var(--purple),var(--purple-dark),var(--orange))}
+.scard:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
 .scard .ico{
-  width:64px;height:64px;border-radius:18px;
+  width:60px;height:60px;border-radius:16px;
   display:flex;align-items:center;justify-content:center;
-  font-size:32px;margin-bottom:20px;
+  font-size:30px;margin-bottom:18px;
   background:var(--teal-pale);
 }
 .scard:nth-child(2) .ico{background:var(--orange-pale)}
 .scard:nth-child(3) .ico{background:#F5E4F0}
-.scard h3{font-size:22px;margin-bottom:10px;font-weight:800;letter-spacing:-0.01em}
-.scard p{color:var(--mut);font-size:15px;line-height:1.55;margin-bottom:18px}
-.scard ul{list-style:none;padding:0;margin:0}
+.scard h3{font-size:21px;margin-bottom:10px;font-weight:800}
+.scard p{color:var(--mut);font-size:15px;line-height:1.55;margin-bottom:16px}
+.scard ul{list-style:none}
 .scard ul li{
-  padding:8px 0 8px 28px;position:relative;font-size:14.5px;color:var(--txt-soft);
-  font-weight:500;
+  padding:6px 0 6px 26px;position:relative;font-size:14.5px;color:var(--txt-soft);font-weight:500;
 }
 .scard ul li::before{
-  content:'✓';position:absolute;left:0;top:8px;color:var(--teal);font-weight:900;
+  content:'✓';position:absolute;left:0;top:6px;color:var(--teal);font-weight:900;
 }
 .scard .price{
-  margin-top:20px;padding-top:18px;border-top:1px dashed var(--line);
+  margin-top:18px;padding-top:16px;border-top:1px dashed var(--line);
   display:flex;justify-content:space-between;align-items:baseline;
 }
 .scard .price small{color:var(--mut);font-size:13px;font-weight:600}
-.scard .price b{color:var(--teal-dark);font-size:18px;font-weight:800}
+.scard .price b{color:var(--teal-dark);font-size:17px;font-weight:800}
 
-/* === CATÁLOGO === */
+/* === CATÁLOGO ESTILO BAMBU LAB / MAKERWORLD === */
 #catalogo{background:linear-gradient(180deg,var(--bg) 0%,var(--teal-pale) 100%)}
+
+.catalog-top-bar{
+  display:flex;flex-direction:column;align-items:center;gap:18px;margin-bottom:32px;
+}
+.pdf-banner{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  background:#fff;border:1.5px solid rgba(74,155,142,.3);
+  border-radius:18px;padding:16px 24px;width:100%;max-width:860px;
+  box-shadow:var(--shadow);
+}
+.pdf-banner-info{display:flex;align-items:center;gap:14px}
+.pdf-banner-ico{
+  width:48px;height:48px;border-radius:14px;background:var(--orange-pale);
+  display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0;
+}
+.pdf-banner-info b{display:block;font-size:16px;color:var(--txt);font-weight:800}
+.pdf-banner-info small{display:block;font-size:13.5px;color:var(--mut)}
+
 .catalog-filters{
-  display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:36px;
+  display:flex;gap:8px;justify-content:center;flex-wrap:wrap;
 }
 .chip{
-  padding:9px 18px;border-radius:99px;
+  padding:9px 16px;border-radius:99px;
   background:#fff;border:1.5px solid var(--line);
-  font-size:14px;font-weight:700;color:var(--txt-soft);
-  cursor:pointer;transition:all .2s;
+  font-size:13.5px;font-weight:700;color:var(--txt-soft);
+  cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:6px;
 }
 .chip:hover{border-color:var(--teal);color:var(--teal-dark)}
 .chip.active{
   background:var(--gradient-main);color:#fff;border-color:transparent;
   box-shadow:0 4px 12px rgba(74,155,142,.3);
 }
+
 .products-grid{
-  display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px;
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:22px;
 }
 .pcard{
   background:#fff;border:1px solid var(--line);border-radius:var(--r);
   overflow:hidden;box-shadow:var(--shadow-sm);
   transition:transform .25s,box-shadow .25s;
-  display:flex;flex-direction:column;
+  display:flex;flex-direction:column;cursor:pointer;
 }
 .pcard:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
 .pcard .img{
@@ -337,63 +500,65 @@ section{padding:100px 24px;position:relative}
   width:100%;height:100%;object-fit:cover;
   transition:transform .4s ease;
 }
-.pcard:hover .img img{transform:scale(1.08)}
-.pcard .img::after{
-  /* Overlay gradiente sutil al pasar mouse */
-  content:'';position:absolute;inset:0;
-  background:linear-gradient(180deg,transparent 50%,rgba(74,155,142,.15));
-  opacity:0;transition:opacity .3s;
-}
-.pcard:hover .img::after{opacity:1}
-.pcard .img .emoji{font-size:80px;filter:drop-shadow(0 8px 16px rgba(0,0,0,.15))}
+.pcard:hover .img img{transform:scale(1.07)}
 .pcard .tag{
-  position:absolute;top:12px;left:12px;
+  position:absolute;top:12px;left:12px;z-index:2;
   background:rgba(255,255,255,.95);color:var(--purple-dark);
   padding:5px 11px;border-radius:99px;font-size:11px;font-weight:800;
-  text-transform:uppercase;letter-spacing:.05em;
+  text-transform:uppercase;letter-spacing:.05em;box-shadow:0 2px 8px rgba(0,0,0,.1);
 }
 .pcard .tag.hot{background:var(--orange);color:#fff}
 .pcard .tag.new{background:var(--teal);color:#fff}
-.pcard .body{padding:20px 18px;flex:1;display:flex;flex-direction:column}
-.pcard h3{font-size:17px;margin-bottom:6px;font-weight:700;line-height:1.3}
+.pcard .body{padding:18px;flex:1;display:flex;flex-direction:column}
+.pcard h3{font-size:17px;margin-bottom:6px;font-weight:800;line-height:1.3;color:var(--txt)}
 .pcard .desc{color:var(--mut);font-size:13.5px;line-height:1.5;margin-bottom:14px;flex:1}
 .pcard .price-row{
   display:flex;justify-content:space-between;align-items:center;
-  margin-bottom:14px;
+  margin-bottom:12px;
 }
-.pcard .price{font-size:22px;font-weight:900;color:var(--teal-dark);letter-spacing:-0.01em}
+.pcard .price{font-size:21px;font-weight:900;color:var(--teal-dark)}
+.pcard .price.custom-price{font-size:15.5px;color:var(--purple-dark);font-weight:800}
 .pcard .price small{font-size:13px;color:var(--mut);font-weight:500;text-decoration:line-through;margin-right:6px}
 .pcard .btn-consultar{
   display:block;width:100%;text-align:center;
-  padding:13px;border-radius:12px;
+  padding:11px;border-radius:12px;
   background:var(--gradient-warm);color:#fff;
-  font-size:15px;font-weight:800;
+  font-size:14.5px;font-weight:800;
   border:none;cursor:pointer;
   transition:transform .15s,box-shadow .15s;
 }
 .pcard .btn-consultar:hover{transform:translateY(-2px);box-shadow:var(--shadow-orange)}
 
-/* === 2 COLUMNAS EN MÓVIL === */
-@media (max-width:680px){
-  .products-grid{grid-template-columns:1fr 1fr!important;gap:10px!important}
-  .pcard{border-radius:14px}
-  .pcard .body{padding:10px 10px 12px}
-  .pcard h3{font-size:13px;margin-bottom:3px;line-height:1.2;
-    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:32px}
-  .pcard .desc{display:none} /* Ocultar descripción en grid móvil, se ve en el modal */
-  .pcard .price{font-size:16px}
-  .pcard .price small{font-size:11px}
-  .pcard .btn-consultar{padding:8px;font-size:13px;border-radius:10px}
-  .pcard .tag{font-size:9px;padding:3px 7px;top:6px;left:6px}
-  .pcard .img .emoji{font-size:48px}
+/* === NUEVA SECCIÓN: EN EL TALLER (FOTOS Y VIDEOS REALES) === */
+#taller{background:var(--bg-alt)}
+.taller-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;
 }
-@media (max-width:400px){
-  .products-grid{gap:8px!important}
+.taller-card{
+  position:relative;border-radius:var(--r);overflow:hidden;
+  aspect-ratio:4/5;background:#111;
+  box-shadow:var(--shadow);border:1px solid var(--line);
 }
+.taller-card img,.taller-card video{
+  width:100%;height:100%;object-fit:cover;transition:transform .4s ease;
+}
+.taller-card:hover img,.taller-card:hover video{transform:scale(1.04)}
+.taller-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,transparent 45%,rgba(0,0,0,.82) 100%);
+  display:flex;flex-direction:column;justify-content:space-between;padding:16px;color:#fff;
+}
+.taller-badge{
+  align-self:flex-start;
+  background:rgba(255,255,255,.92);color:var(--teal-dark);
+  padding:4px 11px;border-radius:99px;font-size:11px;font-weight:800;text-transform:uppercase;
+}
+.taller-badge.video-badge{background:var(--orange);color:#fff}
+.taller-info b{font-size:16px;font-weight:800;display:block;line-height:1.3;text-shadow:0 2px 6px rgba(0,0,0,.5)}
 
 /* === MODAL DE DETALLE DEL PRODUCTO === */
 .pmodal-overlay{
-  position:fixed;inset:0;z-index:200;
+  position:fixed;inset:0;z-index:250;
   background:rgba(0,0,0,.75);
   display:flex;align-items:flex-end;justify-content:center;
   opacity:0;pointer-events:none;transition:opacity .3s;
@@ -401,10 +566,9 @@ section{padding:100px 24px;position:relative}
 }
 .pmodal-overlay.show{opacity:1;pointer-events:auto}
 .pmodal{
-  background:#fff;width:100%;max-width:560px;max-height:92vh;
+  background:#fff;width:100%;max-width:540px;max-height:92vh;
   border-radius:24px 24px 0 0;overflow-y:auto;
   transform:translateY(100%);transition:transform .35s cubic-bezier(.32,.72,0,1);
-  -webkit-overflow-scrolling:touch;
 }
 .pmodal-overlay.show .pmodal{transform:translateY(0)}
 @media (min-width:681px){
@@ -412,302 +576,189 @@ section{padding:100px 24px;position:relative}
   .pmodal{border-radius:24px;max-height:88vh}
 }
 .pmodal-close{
-  position:sticky;top:0;float:right;z-index:10;
+  position:sticky;top:12px;float:right;z-index:10;
   width:36px;height:36px;border-radius:50%;
   background:rgba(255,255,255,.95);border:none;
-  font-size:22px;color:var(--txt);cursor:pointer;
-  margin:12px 12px 0 0;
-  box-shadow:0 2px 8px rgba(0,0,0,.15);
+  font-size:20px;color:var(--txt);cursor:pointer;
+  margin:12px 12px 0 0;box-shadow:0 2px 10px rgba(0,0,0,.18);
   display:flex;align-items:center;justify-content:center;
 }
-.pmodal-close:active{transform:scale(.9)}
-
-/* === CARRUSEL DE FOTOS (SCROLL HORIZONTAL) === */
-.carrusel-wrap{
-  position:relative;width:100%;overflow:hidden;
+.pmodal-img{
+  width:100%;aspect-ratio:1;object-fit:cover;
+  background:var(--teal-pale);margin-top:-48px;
 }
-.carrusel-track{
-  display:flex;overflow-x:auto;scroll-snap-type:x mandatory;
-  -webkit-overflow-scrolling:touch;
-  scrollbar-width:none; /* Firefox */
-  -ms-overflow-style:none; /* IE */
-}
-.carrusel-track::-webkit-scrollbar{display:none} /* Chrome/Safari */
-.carrusel-slide{
-  flex:0 0 100%;scroll-snap-align:start;
-  aspect-ratio:1;background:linear-gradient(135deg,var(--teal-pale),var(--orange-pale));
-  display:flex;align-items:center;justify-content:center;
-  position:relative;
-}
-.carrusel-slide img{width:100%;height:100%;object-fit:cover}
-.carrusel-slide .emoji{font-size:100px;filter:drop-shadow(0 8px 16px rgba(0,0,0,.15))}
-.carrusel-btn{
-  position:absolute;top:50%;transform:translateY(-50%);
-  width:40px;height:40px;border-radius:50%;
-  background:rgba(255,255,255,.9);border:none;
-  font-size:22px;color:var(--txt);cursor:pointer;
-  box-shadow:0 2px 8px rgba(0,0,0,.2);
-  display:flex;align-items:center;justify-content:center;
-  z-index:5;transition:background .2s;
-}
-.carrusel-btn:active{background:#fff;transform:translateY(-50%) scale(.9)}
-.carrusel-btn.prev{left:10px}
-.carrusel-btn.next{right:10px}
-.carrusel-dots{
-  display:flex;gap:6px;justify-content:center;
-  padding:10px 0 4px;background:#fff;
-}
-.carrusel-dot{
-  width:7px;height:7px;border-radius:50%;background:var(--line);
-  cursor:pointer;transition:.25s;
-}
-.carrusel-dot.active{background:var(--teal);width:22px;border-radius:4px}
-.carrusel-counter{
-  position:absolute;top:10px;right:12px;z-index:5;
-  background:rgba(0,0,0,.6);color:#fff;
-  padding:4px 10px;border-radius:99px;font-size:12px;font-weight:700;
-}
-
-/* === CONTENIDO DEL MODAL === */
-.pmodal-body{padding:20px 22px 28px}
+.pmodal-body{padding:22px 24px 28px}
 .pmodal-tag{
   display:inline-block;background:var(--teal-pale);color:var(--teal-dark);
   padding:4px 12px;border-radius:99px;font-size:12px;font-weight:800;
-  text-transform:uppercase;letter-spacing:.05em;margin-bottom:10px;
+  text-transform:uppercase;margin-bottom:10px;
 }
 .pmodal-tag.hot{background:var(--orange);color:#fff}
 .pmodal-tag.new{background:var(--teal);color:#fff}
-.pmodal h2{font-size:24px;font-weight:900;color:var(--txt);margin-bottom:8px;line-height:1.2}
-.pmodal-price-big{
-  font-size:32px;font-weight:900;color:var(--teal-dark);
-  letter-spacing:-0.02em;margin-bottom:4px;
-}
-.pmodal-price-big small{
-  font-size:16px;color:var(--mut);font-weight:500;
-  text-decoration:line-through;margin-right:8px;
-}
-.pmodal-desc{
-  color:var(--txt-soft);font-size:16px;line-height:1.6;
-  margin:16px 0 20px;
-}
-.pmodal-features{
-  display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px;
-}
+.pmodal h2{font-size:23px;font-weight:900;color:var(--txt);margin-bottom:6px;line-height:1.2}
+.pmodal-price-big{font-size:28px;font-weight:900;color:var(--teal-dark);margin-bottom:12px}
+.pmodal-price-big.custom{font-size:20px;color:var(--purple-dark)}
+.pmodal-desc{color:var(--txt-soft);font-size:15.5px;line-height:1.6;margin-bottom:18px}
+.pmodal-features{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
 .pmodal-feature{
   background:var(--bg);border:1px solid var(--line);
-  padding:6px 12px;border-radius:99px;font-size:13px;font-weight:600;
-  color:var(--txt-soft);
+  padding:6px 12px;border-radius:99px;font-size:12.5px;font-weight:600;color:var(--txt-soft);
 }
 .pmodal-actions{display:flex;gap:10px;flex-wrap:wrap}
-.pmodal-actions .btn{flex:1;min-width:140px}
+.pmodal-actions .btn{flex:1;min-width:140px;justify-content:center}
 
 /* === PROCESO === */
-#proceso{background:var(--bg-alt)}
+#proceso{background:var(--bg)}
 .steps-grid{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;
-  position:relative;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;
 }
 .step{
-  text-align:center;padding:28px 20px;
-  position:relative;
+  background:#fff;border:1px solid var(--line);border-radius:var(--r);
+  text-align:center;padding:28px 20px;box-shadow:var(--shadow-sm);
 }
 .step .num{
-  width:56px;height:56px;border-radius:50%;
+  width:52px;height:52px;border-radius:50%;
   background:var(--gradient-main);color:#fff;
   display:flex;align-items:center;justify-content:center;
-  font-size:22px;font-weight:900;
-  margin:0 auto 18px;
-  box-shadow:0 8px 20px rgba(74,155,142,.35);
+  font-size:20px;font-weight:900;margin:0 auto 16px;
+  box-shadow:0 8px 18px rgba(74,155,142,.3);
 }
-.step:nth-child(2) .num{background:var(--gradient-warm);box-shadow:0 8px 20px rgba(232,122,63,.35)}
-.step:nth-child(3) .num{background:linear-gradient(135deg,var(--purple),var(--purple-dark));box-shadow:0 8px 20px rgba(181,40,160,.35)}
-.step:nth-child(4) .num{background:linear-gradient(135deg,var(--green-water),var(--teal));box-shadow:0 8px 20px rgba(109,191,176,.4)}
-.step h3{font-size:18px;margin-bottom:10px;font-weight:800}
+.step:nth-child(2) .num{background:var(--gradient-warm);box-shadow:0 8px 18px rgba(232,122,63,.3)}
+.step:nth-child(3) .num{background:linear-gradient(135deg,var(--purple),var(--purple-dark));box-shadow:0 8px 18px rgba(181,40,160,.3)}
+.step:nth-child(4) .num{background:linear-gradient(135deg,var(--green-water),var(--teal));box-shadow:0 8px 18px rgba(109,191,176,.35)}
+.step h3{font-size:18px;margin-bottom:8px;font-weight:800}
 .step p{color:var(--mut);font-size:14.5px;line-height:1.5}
 
-/* === POR QUÉ ELEGIRNOS === */
-#por-que{background:var(--bg)}
+/* === POR QUÉ ELEGIRNOS (VENTAJAS TÉCNICAS Y DE SERVICIO) === */
+#por-que{background:var(--bg-alt)}
 .why-grid{
   display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;
 }
 .wcard{
   background:var(--glass-bg);
-  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
   border:1px solid rgba(74,155,142,.2);
-  border-radius:var(--r);padding:28px 24px;
-  box-shadow:var(--shadow-sm);
-  text-align:center;
-  transition:transform .25s;
+  border-radius:var(--r);padding:26px 22px;
+  box-shadow:var(--shadow-sm);text-align:center;transition:transform .25s;
 }
 .wcard:hover{transform:translateY(-4px)}
 .wcard .ico{
-  width:64px;height:64px;border-radius:18px;
+  width:58px;height:58px;border-radius:16px;
   display:flex;align-items:center;justify-content:center;
-  font-size:30px;margin:0 auto 16px;
+  font-size:28px;margin:0 auto 14px;
   background:linear-gradient(135deg,var(--teal-pale),var(--orange-pale));
-  box-shadow:inset 0 2px 4px rgba(255,255,255,.8);
 }
-.wcard h3{font-size:17px;margin-bottom:8px;font-weight:700}
+.wcard h3{font-size:17px;margin-bottom:8px;font-weight:800}
 .wcard p{color:var(--mut);font-size:14px;line-height:1.5}
 
-/* === SOBRE NOSOTROS === */
-#sobre{background:var(--bg-alt)}
+/* === TALLER Y COMPROMISO (SOBRE NOSOTROS REDISEÑADO Y PROFESIONAL) === */
+#sobre{background:linear-gradient(180deg,var(--bg) 0%,var(--teal-pale) 100%)}
 .about-grid{
-  display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;
+  display:grid;grid-template-columns:0.9fr 1.1fr;gap:48px;align-items:center;
 }
 .about-visual{
-  position:relative;
-  display:flex;align-items:center;justify-content:center;
-  min-height:380px;
+  position:relative;display:flex;align-items:center;justify-content:center;min-height:340px;
 }
 .about-visual .circle-bg{
-  position:absolute;width:340px;height:340px;border-radius:50%;
-  background:var(--gradient-mix);background-size:200% 200%;
-  animation:gradientShift 18s ease infinite;
-  filter:blur(40px);opacity:.25;
+  position:absolute;width:300px;height:300px;border-radius:50%;
+  background:var(--gradient-mix);filter:blur(40px);opacity:.25;
 }
 .about-visual .logo-frame{
   position:relative;z-index:2;
-  width:280px;height:280px;border-radius:50%;
-  background:#fff;padding:18px;
-  box-shadow:0 20px 50px rgba(74,155,142,.25);
+  width:250px;height:250px;border-radius:50%;
+  background:#fff;padding:16px;box-shadow:0 20px 50px rgba(74,155,142,.25);
   display:flex;align-items:center;justify-content:center;
 }
 .about-visual .logo-frame img{width:100%;height:100%;object-fit:contain;border-radius:50%}
 .about-visual .badge-flotante{
-  position:absolute;bottom:30px;right:-10px;z-index:3;
-  background:#fff;border-radius:14px;padding:12px 18px;
-  box-shadow:var(--shadow);font-weight:800;font-size:14px;
+  position:absolute;bottom:24px;right:10px;z-index:3;
+  background:#fff;border-radius:14px;padding:10px 16px;
+  box-shadow:var(--shadow);font-weight:800;font-size:13.5px;
   display:flex;align-items:center;gap:8px;color:var(--teal-dark);
 }
-.about-visual .badge-flotante .emoji{font-size:24px}
+.about-content .eyebrow-left{
+  display:inline-flex;align-items:center;gap:6px;
+  background:#fff;color:var(--teal-dark);
+  padding:6px 14px;border-radius:99px;font-size:12.5px;font-weight:800;
+  text-transform:uppercase;letter-spacing:.08em;margin-bottom:14px;
+}
 .about-content h2{
-  font-size:clamp(28px,4vw,40px);margin-bottom:18px;
+  font-size:clamp(26px,3.8vw,38px);margin-bottom:16px;
   font-weight:900;letter-spacing:-0.02em;line-height:1.15;
 }
 .about-content .lead{
-  font-size:18px;color:var(--txt-soft);margin-bottom:24px;line-height:1.6;
+  font-size:17.5px;color:var(--txt-soft);margin-bottom:18px;line-height:1.6;font-weight:500;
 }
-.about-content p{color:var(--mut);margin-bottom:18px;line-height:1.7}
-.about-stats{
-  display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;
-  margin-top:32px;padding-top:32px;border-top:1px solid var(--line);
+.about-content p{color:var(--mut);margin-bottom:16px;line-height:1.65}
+.about-pillars{
+  display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px;
 }
-.about-stat b{font-size:30px;font-weight:900;
-  background:var(--gradient-mix);-webkit-background-clip:text;
-  -webkit-text-fill-color:transparent;background-clip:text;
-  display:block;line-height:1;
+.pillar{
+  background:#fff;padding:14px 16px;border-radius:14px;border:1px solid rgba(74,155,142,.2);
 }
-.about-stat small{color:var(--mut);font-size:13px;font-weight:600;
-  text-transform:uppercase;letter-spacing:.05em;
-}
-
-/* === TESTIMONIOS === */
-#testimonios{background:linear-gradient(180deg,var(--bg) 0%,var(--teal-pale) 100%)}
-.test-grid{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;
-}
-.tcard{
-  background:var(--glass-bg);
-  -webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);
-  border:1px solid rgba(74,155,142,.25);
-  border-radius:var(--r);padding:28px 26px;
-  box-shadow:var(--glass-shadow);position:relative;
-  transition:transform .25s,box-shadow .25s;
-}
-.tcard:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
-.tcard .stars{color:#FFB800;font-size:18px;margin-bottom:14px;letter-spacing:2px}
-.tcard .quote{color:var(--txt-soft);font-size:15.5px;line-height:1.65;margin-bottom:20px;font-style:italic}
-.tcard .quote::before{content:'"';font-size:48px;color:var(--teal);line-height:0;
-  vertical-align:-18px;margin-right:4px;font-family:Georgia,serif}
-.tcard .author{display:flex;align-items:center;gap:12px}
-.tcard .avatar{
-  width:48px;height:48px;border-radius:50%;
-  background:var(--gradient-warm);color:#fff;
-  display:flex;align-items:center;justify-content:center;
-  font-weight:800;font-size:18px;
-}
-.tcard .author-info b{display:block;font-size:15px;font-weight:700}
-.tcard .author-info small{color:var(--mut);font-size:13px}
-.tcard .product-tag{
-  display:inline-block;background:var(--teal-pale);color:var(--teal-dark);
-  padding:3px 10px;border-radius:99px;font-size:11px;font-weight:700;
-  margin-top:10px;
-}
+.pillar b{display:block;font-size:14.5px;color:var(--teal-dark);margin-bottom:3px}
+.pillar small{font-size:13px;color:var(--mut);line-height:1.4;display:block}
 
 /* === FAQ === */
 #faq{background:var(--bg-alt)}
 .faq-list{max-width:780px;margin:0 auto}
 .faq-item{
   background:var(--glass-bg);
-  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
   border:1px solid rgba(74,155,142,.2);
-  border-radius:var(--r-sm);padding:20px 24px;margin-bottom:12px;
-  box-shadow:var(--shadow-sm);overflow:hidden;
-  transition:max-height .3s;
+  border-radius:var(--r-sm);padding:18px 22px;margin-bottom:12px;
+  box-shadow:var(--shadow-sm);
 }
 .faq-item summary{
-  font-weight:800;font-size:17px;cursor:pointer;list-style:none;
-  display:flex;justify-content:space-between;align-items:center;gap:14px;
-  color:var(--txt);
+  font-weight:800;font-size:16.5px;cursor:pointer;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;color:var(--txt);
 }
 .faq-item summary::-webkit-details-marker{display:none}
 .faq-item summary::after{
-  content:'+';font-size:28px;color:var(--teal);font-weight:900;
-  transition:transform .25s;flex-shrink:0;
+  content:'+';font-size:26px;color:var(--teal);font-weight:900;transition:transform .25s;flex-shrink:0;
 }
 .faq-item[open] summary::after{transform:rotate(45deg)}
 .faq-item p{
-  color:var(--mut);font-size:15px;line-height:1.6;margin-top:14px;
-  padding-top:14px;border-top:1px dashed var(--line);
+  color:var(--mut);font-size:15px;line-height:1.6;margin-top:12px;
+  padding-top:12px;border-top:1px dashed var(--line);
 }
 .faq-item p strong{color:var(--teal-dark)}
 
-/* === CTA SECTION === */
+/* === CTA BAND === */
 .cta-band{
   background:var(--gradient-mix);
   background-size:200% 200%;
   animation:gradientShift 12s ease infinite;
   border-radius:var(--r-lg);
-  padding:60px 40px;
-  text-align:center;color:#fff;
-  position:relative;overflow:hidden;
-  max-width:1100px;margin:0 auto;
-  box-shadow:var(--shadow-lg);
+  padding:54px 36px;text-align:center;color:#fff;
+  max-width:1100px;margin:0 auto;box-shadow:var(--shadow-lg);
 }
-.cta-band::before{
-  content:'';position:absolute;top:0;left:0;right:0;height:1px;
-  background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent);
-}
-.cta-band h2{font-size:clamp(26px,4vw,38px);margin-bottom:12px;font-weight:900;letter-spacing:-0.02em}
-.cta-band p{font-size:18px;opacity:.95;margin-bottom:28px;max-width:600px;margin-left:auto;margin-right:auto}
+.cta-band h2{font-size:clamp(24px,4vw,36px);margin-bottom:12px;font-weight:900}
+.cta-band p{font-size:17px;opacity:.95;margin-bottom:26px;max-width:600px;margin-left:auto;margin-right:auto}
 .cta-band .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 
 /* === CONTACTO / REDES === */
 #contacto{background:var(--bg-alt)}
 .contact-grid{
-  display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;
+  display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start;
 }
 .contact-card{
   background:#fff;border:1px solid var(--line);border-radius:var(--r);
-  padding:32px 28px;box-shadow:var(--shadow);
+  padding:30px 26px;box-shadow:var(--shadow);
 }
-.contact-card h3{font-size:24px;margin-bottom:8px;font-weight:800}
-.contact-card .sub{color:var(--mut);font-size:15px;margin-bottom:24px}
+.contact-card h3{font-size:23px;margin-bottom:6px;font-weight:800}
+.contact-card .sub{color:var(--mut);font-size:14.5px;margin-bottom:20px}
 .contact-row{
-  display:flex;align-items:center;gap:14px;padding:14px 0;
-  border-bottom:1px solid var(--line);
+  display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);
 }
 .contact-row:last-child{border-bottom:none}
 .contact-row .ico{
-  width:48px;height:48px;border-radius:14px;
+  width:46px;height:46px;border-radius:14px;
   display:flex;align-items:center;justify-content:center;
-  font-size:22px;background:var(--teal-pale);flex-shrink:0;
+  font-size:21px;background:var(--teal-pale);flex-shrink:0;
 }
 .contact-row:nth-child(2) .ico{background:var(--orange-pale)}
 .contact-row:nth-child(3) .ico{background:#E0F7FA}
 .contact-row:nth-child(4) .ico{background:#F5E4F0}
-.contact-row .info b{display:block;font-size:15.5px;font-weight:700;color:var(--txt)}
+.contact-row .info b{display:block;font-size:15px;font-weight:700;color:var(--txt)}
 .contact-row .info small{color:var(--mut);font-size:13.5px}
 .contact-row .info a{color:var(--teal-dark);font-weight:600}
 
@@ -715,140 +766,161 @@ section{padding:100px 24px;position:relative}
   background:var(--gradient-warm);
   background-size:200% 200%;
   animation:gradientShift 18s ease infinite;
-  border-radius:var(--r);
-  padding:32px 28px;
-  color:#fff;
+  border-radius:var(--r);padding:30px 26px;color:#fff;
   box-shadow:0 8px 24px rgba(181,40,160,.25);
 }
-.social-card h3{font-size:24px;margin-bottom:8px;font-weight:800}
-.social-card .sub{opacity:.95;font-size:15px;margin-bottom:24px}
+.social-card h3{font-size:23px;margin-bottom:6px;font-weight:800}
+.social-card .sub{opacity:.95;font-size:14.5px;margin-bottom:22px}
 .social-grid{
   display:grid;grid-template-columns:1fr 1fr;gap:12px;
 }
 .social-btn{
   display:flex;align-items:center;gap:12px;
-  padding:16px 18px;border-radius:14px;
+  padding:15px 16px;border-radius:14px;
   background:rgba(255,255,255,.18);
   -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
-  border:1.5px solid rgba(255,255,255,.3);
-  color:#fff;font-weight:700;font-size:15px;
-  transition:all .2s;
+  border:1.5px solid rgba(255,255,255,.32);
+  color:#fff;font-weight:700;font-size:15px;transition:all .2s;
 }
-.social-btn:hover{background:rgba(255,255,255,.3);transform:translateY(-2px)}
-.social-btn .ico{font-size:24px}
-.social-btn small{display:block;font-size:12px;opacity:.85;font-weight:500}
+.social-btn:hover{background:rgba(255,255,255,.3);transform:translateY(-2px);color:#fff}
+.social-btn .ico{font-size:23px}
+.social-btn small{display:block;font-size:12px;opacity:.9;font-weight:500}
 
 /* === FOOTER === */
-footer{
-  background:#1F2937;color:#fff;padding:60px 24px 30px;
-}
+footer{background:#1F2937;color:#fff;padding:56px 24px 28px}
 .foot-inner{
   max-width:1280px;margin:0 auto;
-  display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;
+  display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:36px;
 }
-.foot-brand{display:flex;align-items:center;gap:14px;margin-bottom:18px}
-.foot-brand img{width:54px;height:54px;border-radius:50%}
+.foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.foot-brand img{width:50px;height:50px;border-radius:50%}
 .foot-brand b{font-size:18px;font-weight:800}
-.foot-brand small{display:block;font-size:13px;opacity:.7}
-footer p{color:rgba(255,255,255,.7);font-size:14px;line-height:1.6}
-footer h4{font-size:15px;font-weight:800;margin-bottom:14px;color:#fff;letter-spacing:.05em;text-transform:uppercase}
+.foot-brand small{display:block;font-size:12.5px;opacity:.75}
+footer p{color:rgba(255,255,255,.72);font-size:14px;line-height:1.6}
+footer h4{font-size:14px;font-weight:800;margin-bottom:14px;color:#fff;letter-spacing:.05em;text-transform:uppercase}
 footer ul{list-style:none}
-footer ul li{padding:6px 0}
-footer ul li a{color:rgba(255,255,255,.7);font-size:14px;transition:color .2s}
+footer ul li{padding:5px 0}
+footer ul li a{color:rgba(255,255,255,.72);font-size:14px;transition:color .2s}
 footer ul li a:hover{color:var(--orange-light)}
 .foot-bottom{
-  max-width:1280px;margin:40px auto 0;
-  padding-top:24px;border-top:1px solid rgba(255,255,255,.1);
+  max-width:1280px;margin:36px auto 0;
+  padding-top:22px;border-top:1px solid rgba(255,255,255,.1);
   display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;
-  font-size:13px;color:rgba(255,255,255,.6);
+  font-size:13px;color:rgba(255,255,255,.65);
 }
-.foot-bottom a{color:rgba(255,255,255,.6)}
 
 /* === BOTONES === */
 .btn{
-  display:inline-flex;align-items:center;gap:10px;
-  padding:15px 26px;border-radius:14px;
-  font-size:16px;font-weight:800;text-decoration:none;
+  display:inline-flex;align-items:center;gap:8px;
+  padding:14px 24px;border-radius:14px;
+  font-size:15.5px;font-weight:800;text-decoration:none;
   cursor:pointer;border:none;transition:all .2s;
-  -webkit-tap-highlight-color:transparent;
 }
 .btn:active{transform:scale(.97)}
 .btn-white{background:#fff;color:var(--teal-dark);box-shadow:0 8px 20px rgba(0,0,0,.15)}
-.btn-white:hover{box-shadow:0 12px 28px rgba(0,0,0,.2);transform:translateY(-2px)}
+.btn-white:hover{box-shadow:0 12px 28px rgba(0,0,0,.22);transform:translateY(-2px);color:var(--teal-dark)}
 .btn-ghost-w{
-  background:rgba(255,255,255,.15);color:#fff;
-  border:1.5px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.16);color:#fff;
+  border:1.5px solid rgba(255,255,255,.45);
   -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
 }
-.btn-ghost-w:hover{background:rgba(255,255,255,.25);transform:translateY(-2px)}
+.btn-ghost-w:hover{background:rgba(255,255,255,.26);transform:translateY(-2px);color:#fff}
 .btn-primary{
   background:var(--gradient-main);color:#fff;
-  box-shadow:0 8px 20px rgba(74,155,142,.3);
+  box-shadow:0 8px 20px rgba(74,155,142,.28);
 }
-.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(74,155,142,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(74,155,142,.38);color:#fff}
 .btn-warm{
   background:var(--gradient-warm);color:#fff;
-  box-shadow:0 8px 20px rgba(232,122,63,.3);
+  box-shadow:0 8px 20px rgba(232,122,63,.28);
 }
-.btn-warm:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(232,122,63,.4)}
-.btn-whatsapp{
-  background:#25D366;color:#fff;
-  box-shadow:0 8px 20px rgba(37,211,102,.3);
-}
-.btn-whatsapp:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(37,211,102,.4)}
+.btn-warm:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(232,122,63,.38);color:#fff}
 
 /* === WHATSAPP FLOTANTE === */
 .wa-float{
-  position:fixed;bottom:24px;right:24px;z-index:200;
-  width:60px;height:60px;border-radius:50%;
+  position:fixed;bottom:22px;right:22px;z-index:200;
+  width:58px;height:58px;border-radius:50%;
   background:#25D366;color:#fff;
   display:flex;align-items:center;justify-content:center;
-  font-size:32px;
-  box-shadow:0 8px 24px rgba(37,211,102,.5);
+  font-size:30px;box-shadow:0 8px 24px rgba(37,211,102,.5);
   transition:transform .2s;
 }
-.wa-float:hover{transform:scale(1.1) rotate(-5deg)}
+.wa-float:hover{transform:scale(1.08) rotate(-5deg);color:#fff}
 .wa-float::before{
   content:'';position:absolute;inset:0;border-radius:50%;
-  background:#25D366;animation:pulse 2s infinite;
-  z-index:-1;
+  background:#25D366;animation:pulse 2s infinite;z-index:-1;
 }
 @keyframes pulse{
   0%{transform:scale(1);opacity:.7}
-  100%{transform:scale(1.8);opacity:0}
+  100%{transform:scale(1.75);opacity:0}
 }
 
-/* === MOBILE === */
+/* === AJUSTES RESPONSIVE PARA TELÉFONOS === */
 @media (max-width:900px){
-  .hero-inner{grid-template-columns:1fr;text-align:center;gap:40px}
+  .hero-inner{grid-template-columns:1fr;text-align:center;gap:32px}
   .hero .actions,.hero .stats{justify-content:center}
   .hero .lead{margin-left:auto;margin-right:auto}
   .contact-grid{grid-template-columns:1fr}
   .foot-inner{grid-template-columns:1fr 1fr}
-  .about-grid{grid-template-columns:1fr;gap:40px}
+  .about-grid{grid-template-columns:1fr;gap:32px}
   .about-content{text-align:center}
-  .about-stats{grid-template-columns:1fr 1fr 1fr;gap:14px}
 }
+
 @media (max-width:680px){
+  /* Barra superior limpia y compacta en móvil */
+  .nav-inner{padding:8px 14px}
+  .nav .brand img{width:36px;height:36px}
+  .nav .brand-txt b{font-size:15.5px}
+  .nav .brand-txt small{font-size:10px}
+  .nav .btn-nav-consultar{padding:7px 12px;font-size:13px}
   .nav .links{display:none}
   .nav .links.open{
     display:flex;flex-direction:column;
     position:absolute;top:100%;left:0;right:0;
-    background:#fff;padding:16px;
-    box-shadow:0 8px 20px rgba(0,0,0,.1);
-    gap:4px;
+    background:#fff;padding:12px 16px;
+    box-shadow:0 12px 24px rgba(0,0,0,.12);
+    border-bottom:1px solid var(--line);gap:4px;
   }
-  .nav .links.open a{padding:12px 16px;border-radius:8px;width:100%}
+  .nav .links.open a{padding:11px 14px;border-radius:10px;width:100%}
   .nav .burger{display:block}
-  section{padding:60px 16px}
-  .hero{padding:120px 16px 80px}
-  .hero .stats{gap:20px}
-  .cta-band{padding:40px 24px}
-  .foot-inner{grid-template-columns:1fr;gap:30px}
-  .foot-bottom{flex-direction:column;text-align:center}
-  .scard{padding:24px 20px}
-  .contact-card,.social-card{padding:24px 20px}
+
+  /* Portada (Hero) ajustada sin espacios vacíos */
+  .hero{padding:92px 16px 86px}
+  .hero::before{height:55px}
+  .hero .badge{font-size:11.5px;padding:6px 12px;margin-bottom:14px}
+  .hero h1{font-size:29px;margin-bottom:12px}
+  .hero .lead{font-size:15.5px;margin-bottom:22px}
+  .hero .actions{flex-direction:column;width:100%;max-width:340px;margin:0 auto 26px}
+  .hero .actions .btn{width:100%;justify-content:center;padding:13px 20px}
+  .hero .stats{gap:18px;justify-content:space-around}
+  .hero .stat b{font-size:24px}
+  .hero .stat small{font-size:11px}
+  .hero .logo-circle{width:230px}
+
+  section{padding:56px 16px}
+  .sec-head{margin-bottom:32px}
+
+  /* Catálogo en 2 columnas limpias en móvil */
+  .products-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .pcard{border-radius:14px}
+  .pcard .body{padding:11px}
+  .pcard h3{font-size:13.5px;margin-bottom:4px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:34px}
+  .pcard .desc{display:none}
+  .pcard .price{font-size:16px}
+  .pcard .price.custom-price{font-size:13px}
+  .pcard .btn-consultar{padding:8px;font-size:12.5px;border-radius:10px}
+  .pcard .tag{font-size:9.5px;padding:3px 8px;top:8px;left:8px}
+
+  /* Vitrina del taller en 2 columnas */
+  .taller-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .taller-info b{font-size:13.5px}
+
+  .pdf-banner{padding:14px 16px;text-align:center;justify-content:center}
+  .pdf-banner-info{flex-direction:column;text-align:center}
+  .about-pillars{grid-template-columns:1fr}
   .social-grid{grid-template-columns:1fr}
+  .foot-inner{grid-template-columns:1fr;gap:26px}
+  .foot-bottom{flex-direction:column;text-align:center}
 }
 </style>
 </head>
@@ -867,13 +939,13 @@ footer ul li a:hover{color:var(--orange-light)}
     <div class="links" id="navLinks">
       <a href="#servicios">Servicios</a>
       <a href="#catalogo">Catálogo</a>
-      <a href="#sobre">Sobre nosotros</a>
-      <a href="#testimonios">Opiniones</a>
+      <a href="#taller">En el taller</a>
+      <a href="#sobre">Nosotros</a>
       <a href="#faq">Preguntas</a>
       <a href="#contacto">Contacto</a>
     </div>
     <div class="cta">
-      <a class="btn btn-primary" href="#" id="navConsultar">💬 Consultar</a>
+      <a class="btn-nav-consultar" href="#" id="navConsultar" target="_blank" rel="noopener">💬 Consultar</a>
       <button class="burger" id="burger" aria-label="Menú">
         <span></span><span></span><span></span>
       </button>
@@ -887,16 +959,16 @@ footer ul li a:hover{color:var(--orange-light)}
     <div>
       <span class="badge">✨ Diseño & Innovación · Impresión 3D</span>
       <h1>Tus ideas impresas en 3D, hechas realidad</h1>
-      <p class="lead">Piezas personalizadas, regalos únicos y prototipos a tu medida. Calidad, creatividad y rapidez en cada impresión. Hecho en Venezuela con pasión por el detalle.</p>
+      <p class="lead">Desde regalos personalizados y llaveros NFC hasta repuestos técnicos, piezas de alta resistencia y prototipos a medida. Fabricado en Isla de Margarita con envíos a toda Venezuela.</p>
       <div class="actions">
         <a class="btn btn-white" href="#catalogo">🎨 Ver catálogo</a>
-        <a class="btn btn-ghost-w" href="#" id="heroConsultar">💬 Pedir por WhatsApp</a>
+        <a class="btn btn-ghost-w" href="catalogo-creaciones-myd.pdf" id="heroPdfBtn" download>📄 Catálogo PDF</a>
       </div>
       <div class="stats">
         <div class="stat"><b>+500</b><small>Piezas impresas</small></div>
         <div class="stat"><b>+200</b><small>Clientes felices</small></div>
-        <div class="stat"><b>24h</b><small>Entrega rápida</small></div>
-        <div class="stat"><b>4.9★</b><small>Calificación</small></div>
+        <div class="stat"><b>24-72h</b><small>Entrega rápida</small></div>
+        <div class="stat"><b>Multicolor</b><small>Alta precisión</small></div>
       </div>
     </div>
     <div class="logo-mock">
@@ -914,54 +986,54 @@ footer ul li a:hover{color:var(--orange-light)}
 <section id="servicios">
   <div class="container">
     <div class="sec-head">
-      <span class="eyebrow">Servicios</span>
-      <h2>Lo que podemos crear para ti</h2>
-      <p>Soluciones completas en impresión 3D FDM, desde una pieza única hasta producciones cortas. Calidad profesional con acabados que enamoran.</p>
+      <span class="eyebrow">Nuestros Servicios</span>
+      <h2>Soluciones 3D para cada necesidad</h2>
+      <p>Combinamos diseño digital e impresión 3D multicolor y técnica para dar respuesta tanto a detalles personales como a proyectos funcionales.</p>
     </div>
     <div class="services-grid">
       <div class="scard">
-        <div class="ico">🖨️</div>
-        <h3>Impresión 3D FDM</h3>
-        <p>Piezas funcionales, prototipos y repuestos impresos con filamento de alta calidad. PLA, ABS, PETG, TPU y más materiales.</p>
-        <ul>
-          <li>Resolución desde 0.12mm</li>
-          <li>Volumen hasta 300×300×400mm</li>
-          <li>Multi-color disponible</li>
-          <li>Acabados y post-procesado</li>
-        </ul>
-        <div class="price">
-          <small>Desde</small>
-          <b>$5 USD</b>
-        </div>
-      </div>
-      <div class="scard">
         <div class="ico">🎨</div>
-        <h3>Piezas Personalizadas</h3>
-        <p>Diseñamos y imprimimos esa pieza que tienes en mente. Regalos únicos, decoración, llaveros, figuras y mucho más.</p>
+        <h3>Personalizados y Regalos</h3>
+        <p>Llaveros con nombre o logotipo, etiquetas inteligentes NFC/QR, figuras articuladas, decoración y detalles únicos para eventos o marcas.</p>
         <ul>
-          <li>Diseño 3D incluido</li>
-          <li>Asesoría sin costo</li>
-          <li>Personalización total</li>
-          <li>Para cualquier ocasión</li>
+          <li>Acabados multicolor de alta definición</li>
+          <li>Personalización con nombres o logos</li>
+          <li>Pedidos individuales o al mayor</li>
+          <li>Asesoría de colores y diseño</li>
         </ul>
         <div class="price">
-          <small>Desde</small>
-          <b>$10 USD</b>
+          <small>Referencia</small>
+          <b>Desde $3 USD</b>
         </div>
       </div>
       <div class="scard">
         <div class="ico">⚙️</div>
-        <h3>Repuestos y Prototipos</h3>
-        <p>¿Necesitas un repuesto que ya no se consigue? ¿Un prototipo para tu proyecto? Lo modelamos e imprimimos a tu medida.</p>
+        <h3>Piezas Técnicas y Repuestos</h3>
+        <p>¿Se rompió una pieza plástica que no se consigue? Fabricamos repuestos funcionales, engranajes, soportes y carcasas a medida.</p>
         <ul>
-          <li>Repuestos funcionales</li>
-          <li>Prototipos rápidos</li>
-          <li>Ingeniería inversa</li>
-          <li>Optimización de diseño</li>
+          <li>Materiales técnicos: PETG, ABS y PLA+</li>
+          <li>Toma de medidas y modelado 3D</li>
+          <li>Alta resistencia mecánica y térmica</li>
+          <li>Prototipos para emprendedores</li>
         </ul>
         <div class="price">
-          <small>Desde</small>
-          <b>$15 USD</b>
+          <small>Referencia</small>
+          <b>Cotización a medida</b>
+        </div>
+      </div>
+      <div class="scard">
+        <div class="ico">🚗</div>
+        <h3>Automotriz y Hogar</h3>
+        <p>Consolas adaptadas, soportes para equipos, clips interiores, organizadores y soluciones prácticas hechas exactamente para tu espacio.</p>
+        <ul>
+          <li>Resistencia al calor interior de vehículos</li>
+          <li>Diseño adaptado a tu modelo</li>
+          <li>Impresión bajo archivo STL o idea</li>
+          <li>Acabado limpio y duradero</li>
+        </ul>
+        <div class="price">
+          <small>Referencia</small>
+          <b>Cotización a medida</b>
         </div>
       </div>
     </div>
@@ -972,22 +1044,48 @@ footer ul li a:hover{color:var(--orange-light)}
 <section id="catalogo">
   <div class="container">
     <div class="sec-head">
-      <span class="eyebrow">Catálogo</span>
-      <h2>Productos disponibles</h2>
-      <p>Una selección de nuestras piezas más solicitadas. ¿No ves lo que buscas? Escríbenos y lo creamos por ti.</p>
+      <span class="eyebrow">Catálogo Destacado</span>
+      <h2>Explora nuestras creaciones</h2>
+      <p>Selecciona una categoría para ver piezas de referencia. Descarga nuestro catálogo general para ver el listado completo con precios actualizados.</p>
     </div>
-    <div class="catalog-filters">
-      <button class="chip active" data-cat="all">✨ Todo</button>
-      <button class="chip" data-cat="llaveros">🔑 Llaveros</button>
-      <button class="chip" data-cat="figuras">🐲 Figuras articuladas</button>
-      <button class="chip" data-cat="tendencias">⭐ Tendencias</button>
-      <button class="chip" data-cat="religion">🙏 Religiosas</button>
-      <button class="chip" data-cat="decoracion">🪴 Macetas</button>
-      <button class="chip" data-cat="utilidad">🏠 Hogar</button>
+
+    <div class="catalog-top-bar">
+      <!-- Banner descarga de catálogo PDF -->
+      <div class="pdf-banner">
+        <div class="pdf-banner-info">
+          <div class="pdf-banner-ico">📄</div>
+          <div>
+            <b>Catálogo General y Lista de Precios (PDF)</b>
+            <small>Descárgalo en tu teléfono para revisar todos nuestros modelos y tarifas</small>
+          </div>
+        </div>
+        <a class="btn btn-warm" href="catalogo-creaciones-myd.pdf" id="catPdfBtn" download>⬇️ Descargar PDF</a>
+      </div>
+
+      <!-- Filtros estilo MakerWorld / Bambu Lab -->
+      <div class="catalog-filters">
+        <button class="chip active" data-cat="all">✨ Todo</button>
+        <button class="chip" data-cat="tendencias">🔥 En Tendencia</button>
+        <button class="chip" data-cat="personalizados">🔑 Personalizados</button>
+        <button class="chip" data-cat="tecnicas">⚙️ Alta Resistencia</button>
+        <button class="chip" data-cat="automotriz">🚗 Automotriz</button>
+        <button class="chip" data-cat="proximamente">⏳ Próximamente</button>
+      </div>
     </div>
-    <div class="products-grid" id="productsGrid">
-      <!-- Productos se inyectan con JS -->
+
+    <div class="products-grid" id="productsGrid"></div>
+  </div>
+</section>
+
+<!-- EN EL TALLER (FOTOS REALES Y VIDEOS CORTOS) -->
+<section id="taller">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">En el Taller</span>
+      <h2>Trabajos reales y proceso de impresión</h2>
+      <p>Un vistazo directo a nuestras impresoras en acción y a las últimas piezas terminadas antes de llegar a manos de nuestros clientes.</p>
     </div>
+    <div class="taller-grid" id="tallerGrid"></div>
   </div>
 </section>
 
@@ -996,29 +1094,29 @@ footer ul li a:hover{color:var(--orange-light)}
   <div class="container">
     <div class="sec-head">
       <span class="eyebrow">Cómo trabajamos</span>
-      <h2>Del concepto a tus manos en 4 pasos</h2>
-      <p>Un proceso simple, transparente y colaborativo. Tú aportas la idea, nosotros la hacemos realidad.</p>
+      <h2>De tu idea a tus manos en 4 pasos</h2>
+      <p>Un proceso simple, directo y transparente. Tú nos cuentas lo que necesitas y nosotros nos encargamos del resto.</p>
     </div>
     <div class="steps-grid">
       <div class="step">
         <div class="num">1</div>
-        <h3>Consúltanos</h3>
-        <p>Escríbenos por WhatsApp con tu idea, foto o dibujo. Te asesoramos sin compromiso.</p>
+        <h3>Cuéntanos tu idea</h3>
+        <p>Escríbenos por WhatsApp con una foto, medida, archivo STL o descripción de la pieza.</p>
       </div>
       <div class="step">
         <div class="num">2</div>
-        <h3>Diseñamos</h3>
-        <p>Modelamos tu pieza en 3D y te enviamos un preview para aprobación antes de imprimir.</p>
+        <h3>Diseño y presupuesto</h3>
+        <p>Preparamos la propuesta digital, elegimos el material ideal y confirmamos el precio exacto.</p>
       </div>
       <div class="step">
         <div class="num">3</div>
-        <h3>Imprimimos</h3>
-        <p>Producción con materiales de alta calidad. Control de calidad en cada capa.</p>
+        <h3>Impresión de precisión</h3>
+        <p>Fabricamos tu pieza con control de calidad capa por capa y acabados cuidados.</p>
       </div>
       <div class="step">
         <div class="num">4</div>
-        <h3>Entregamos</h3>
-        <p>Coordino la entrega o envío. Tu pieza lista en 24-72 horas según el proyecto.</p>
+        <h3>Entrega o envío</h3>
+        <p>Entregamos personalmente en Isla de Margarita o enviamos a toda Venezuela.</p>
       </div>
     </div>
   </div>
@@ -1028,46 +1126,36 @@ footer ul li a:hover{color:var(--orange-light)}
 <section id="por-que">
   <div class="container">
     <div class="sec-head">
-      <span class="eyebrow">Por qué Creaciones MyD</span>
-      <h2>Más que impresión, calidad y confianza</h2>
-      <p>Cada pieza cuenta una historia. La tuya merece ser impresa con dedicación, materiales premium y atención al detalle.</p>
+      <span class="eyebrow">Ventajas Creaciones MyD</span>
+      <h2>Calidad, tecnología y atención directa</h2>
+      <p>Cuidamos cada parámetro de impresión para que recibas piezas firmes, estéticas y duraderas.</p>
     </div>
     <div class="why-grid">
       <div class="wcard">
         <div class="ico">🎯</div>
-        <h3>Precisión garantizada</h3>
-        <p>Resolución profesional desde 0.12mm. Cada pieza pasa por control de calidad.</p>
+        <h3>Alta precisión</h3>
+        <p>Boquillas de detalle fino y calibración exacta para acabados limpios y profesionales.</p>
       </div>
       <div class="wcard">
-        <div class="ico">⚡</div>
-        <h3>Entrega rápida</h3>
-        <p>La mayoría de pedidos listos en 24-48 horas. Producción express disponible.</p>
+        <div class="ico">🌈</div>
+        <h3>Impresión Multicolor</h3>
+        <p>Combinación de colores integrados directamente en la pieza sin pinturas que se pelen.</p>
       </div>
       <div class="wcard">
-        <div class="ico">💎</div>
-        <h3>Materiales premium</h3>
-        <p>PLA, ABS, PETG, TPU de marcas reconocidas. Solo lo mejor para tu proyecto.</p>
+        <div class="ico">🛡️</div>
+        <h3>Materiales seleccionados</h3>
+        <p>PLA, PLA+, PETG y ABS según el uso: decorativo, exterior o esfuerzo mecánico.</p>
       </div>
       <div class="wcard">
         <div class="ico">🤝</div>
-        <h3>Asesoría gratuita</h3>
-        <p>Te ayudamos a elegir el material, color y diseño ideal para tu necesidad.</p>
-      </div>
-      <div class="wcard">
-        <div class="ico">💰</div>
-        <h3>Precios justos</h3>
-        <p>Transparentes desde el inicio. Sin sorpresas. Pago en USD, Bs o transferencias.</p>
-      </div>
-      <div class="wcard">
-        <div class="ico">🇻🇪</div>
-        <h3>Hecho en Venezuela</h3>
-        <p>Apoyando el talento local. Cada compra impulsa a un emprendedor venezolano.</p>
+        <h3>Asesoría personalizada</h3>
+        <p>Te orientamos en tamaño, relleno, resistencia y costos antes de iniciar el trabajo.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SOBRE NOSOTROS -->
+<!-- SOBRE NOSOTROS (ENFOQUE PROFESIONAL Y FAMILIAR) -->
 <section id="sobre">
   <div class="container">
     <div class="about-grid">
@@ -1077,115 +1165,25 @@ footer ul li a:hover{color:var(--orange-light)}
           <img src="logo-512.png" alt="Creaciones MyD">
         </div>
         <div class="badge-flotante">
-          <span class="emoji">🇻🇪</span>
-          <span>Hecho en Venezuela</span>
+          <span>🇻🇪</span>
+          <span>Isla de Margarita, Venezuela</span>
         </div>
       </div>
       <div class="about-content">
-        <span class="sec-head"><span class="eyebrow" style="margin-bottom:16px">Sobre nosotros</span></span>
-        <h2>Nuestra historia, tu historia</h2>
-        <p class="lead">Lo que empezó como un hobby en una esquina del cuarto, hoy es un taller dedicado a transformar ideas en piezas tangibles que alegran la vida.</p>
-        <p>Somos <strong>Creaciones MyD</strong>, un emprendimiento venezolano apasionado por la impresión 3D y el diseño. Cada pieza que sale de nuestras impresoras lleva algo más que filamento: lleva horas de aprendizaje, dedicación y el deseo de que tú, cliente, sientas que recibiste algo único, hecho solo para ti.</p>
-        <p>Trabajamos con materiales premium, controlamos cada capa, cuidamos cada detalle. Desde un llavero personalizado hasta una figura de colección o una imagen religiosa, todo pasa por nuestras manos con la misma pasión.</p>
-        <div class="about-stats">
-          <div class="about-stat">
-            <b>+500</b>
-            <small>Piezas impresas</small>
+        <span class="eyebrow-left">Sobre Creaciones MyD</span>
+        <h2>Taller familiar de diseño y fabricación 3D</h2>
+        <p class="lead">Somos un taller especializado en impresión 3D FDM ubicado en la Isla de Margarita, dedicado a convertir ideas, necesidades técnicas y detalles personalizados en objetos reales.</p>
+        <p>En <strong>Creaciones MyD</strong> combinamos creatividad, conocimiento técnico y dedicación artesanal en cada proyecto. Atendemos tanto a clientes particulares que buscan un regalo original, como a comercios, técnicos y conductores que requieren piezas funcionales o repuestos difíciles de conseguir.</p>
+        <div class="about-pillars">
+          <div class="pillar">
+            <b>Atención directa</b>
+            <small>Trato cercano y seguimiento real de tu pedido de inicio a fin.</small>
           </div>
-          <div class="about-stat">
-            <b>+200</b>
-            <small>Clientes felices</small>
-          </div>
-          <div class="about-stat">
-            <b>4.9★</b>
-            <small>Calificación</small>
+          <div class="pillar">
+            <b>Envíos nacionales</b>
+            <small>Entregas locales en Nueva Esparta y envíos seguros a todo el país.</small>
           </div>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- TESTIMONIOS -->
-<section id="testimonios">
-  <div class="container">
-    <div class="sec-head">
-      <span class="eyebrow">Opiniones de clientes</span>
-      <h2>Lo que dicen de nosotros</h2>
-      <p>Cada cliente es una historia. Estas son algunas de las personas que confiaron en nosotros y volverían a hacerlo.</p>
-    </div>
-    <div class="test-grid">
-      <div class="tcard">
-        <div class="stars">★★★★★</div>
-        <p class="quote">Encantada con mi dragón articulado! Quedó igualito a la foto y me llegó rapidísimo. Mario me asesoró en todo momento. Volveré a comprar sin duda.</p>
-        <div class="author">
-          <div class="avatar">M</div>
-          <div class="author-info">
-            <b>María González</b>
-            <small>Caracas · Hace 2 semanas</small>
-          </div>
-        </div>
-        <span class="product-tag">🐲 Dragón Articulado</span>
-      </div>
-      <div class="tcard">
-        <div class="stars">★★★★★</div>
-        <p class="quote">Pedí unos llaveros con los nombres de mis hijos para el día del padre. Excelente calidad, colores vibrantes y el dueño súper atento. Mi esposo los amó.</p>
-        <div class="author">
-          <div class="avatar">C</div>
-          <div class="author-info">
-            <b>Carolina Pérez</b>
-            <small>Valencia · Hace 1 mes</small>
-          </div>
-        </div>
-        <span class="product-tag">🔑 Llaveros personalizados</span>
-      </div>
-      <div class="tcard">
-        <div class="stars">★★★★★</div>
-        <p class="quote">Compré la Virgen de Guadalupe para mi mamá y se emocionó. El acabado dorado es precioso, se nota el trabajo bien hecho. Recomendadísimo.</p>
-        <div class="author">
-          <div class="avatar">J</div>
-          <div class="author-info">
-            <b>José Rodríguez</b>
-            <small>Maracaibo · Hace 3 semanas</small>
-          </div>
-        </div>
-        <span class="product-tag">🙏 Virgen de Guadalupe</span>
-      </div>
-      <div class="tcard">
-        <div class="stars">★★★★★</div>
-        <p class="quote">Excelente trabajo con el organizador de mi escritorio. Llegó impecable y en el tiempo prometido. Ahora tengo todo ordenado. 100% recomendados.</p>
-        <div class="author">
-          <div class="avatar">A</div>
-          <div class="author-info">
-            <b>Andrea Martínez</b>
-            <small>Caracas · Hace 2 meses</small>
-          </div>
-        </div>
-        <span class="product-tag">🏠 Organizador escritorio</span>
-      </div>
-      <div class="tcard">
-        <div class="stars">★★★★★</div>
-        <p class="quote">Pedí un Grogu para mi novio fan de Star Wars y quedó espectacular. El detalle es increíble, parece de tienda pero más personalizado. Lo amó.</p>
-        <div class="author">
-          <div class="avatar">L</div>
-          <div class="author-info">
-            <b>Luisana Díaz</b>
-            <small>Barquisimeto · Hace 1 semana</small>
-          </div>
-        </div>
-        <span class="product-tag">⭐ Grogu/Baby Yoda</span>
-      </div>
-      <div class="tcard">
-        <div class="stars">★★★★★</div>
-        <p class="quote">La maceta geométrica es hermosa. Mi suculenta quedó elegante. Material resistente y el diseño es único. Ya quiero pedir otra para la cocina.</p>
-        <div class="author">
-          <div class="avatar">S</div>
-          <div class="author-info">
-            <b>Sofía Ramírez</b>
-            <small>Maracay · Hace 5 semanas</small>
-          </div>
-        </div>
-        <span class="product-tag">🪴 Maceta geométrica</span>
       </div>
     </div>
   </div>
@@ -1197,48 +1195,32 @@ footer ul li a:hover{color:var(--orange-light)}
     <div class="sec-head">
       <span class="eyebrow">Preguntas frecuentes</span>
       <h2>Resolvemos tus dudas</h2>
-      <p>Las preguntas más comunes que nos hacen. Si tienes otra, escríbenos por WhatsApp.</p>
+      <p>Respuestas rápidas sobre tiempos, materiales, envíos y pedidos personalizados.</p>
     </div>
     <div class="faq-list">
       <details class="faq-item" open>
         <summary>¿Cuánto tarda en estar lista mi pieza?</summary>
-        <p>Depende del tamaño y complejidad. La mayoría de piezas están listas en <strong>24 a 72 horas</strong>. Piezas grandes o pedidos de varias unidades pueden tomar hasta una semana. Te decimos el tiempo exacto al confirmar tu pedido.</p>
+        <p>La mayoría de piezas personalizadas y repuestos están listos en <strong>24 a 72 horas</strong>, dependiendo del tamaño, cantidad de colores y complejidad del diseño. Te confirmamos el plazo exacto antes de iniciar.</p>
       </details>
       <details class="faq-item">
-        <summary>¿Hacen envíos a todo el país?</summary>
-        <p><strong>Sí, enviamos a todo Venezuela.</strong> Trabajamos con Zoom, Tealca y MRW. El costo del envío se calcula según tu ubicación y el peso del paquete. También puedes coordinar retiro en Caracas si prefieres.</p>
+        <summary>¿Dónde están ubicados y hacen envíos nacionales?</summary>
+        <p>Estamos ubicados en la <strong>Isla de Margarita, Estado Nueva Esparta</strong>, donde realizamos entregas personales. También hacemos <strong>envíos a toda Venezuela</strong> a través de Zoom, Tealca y MRW.</p>
       </details>
       <details class="faq-item">
-        <summary>¿Qué materiales usan?</summary>
-        <p>Trabajamos con los mejores materiales del mercado: <strong>PLA</strong> (ideal para piezas decorativas y regalos), <strong>PETG</strong> (resistente, para piezas que aguantan uso), <strong>ABS</strong> (para piezas técnicas) y <strong>TPU</strong> (flexible, para fundas y piezas que se doblan). Te recomendamos el mejor según tu uso.</p>
+        <summary>¿Qué materiales utilizan según el tipo de pieza?</summary>
+        <p>Trabajamos con <strong>PLA y PLA+</strong> para regalos, llaveros, figuras y decoración; y con <strong>PETG o ABS</strong> para piezas técnicas, repuestos y soportes automotrices que requieren resistencia al calor y al esfuerzo.</p>
       </details>
       <details class="faq-item">
-        <summary>¿Puedo personalizar el color y diseño?</summary>
-        <p><strong>¡Por supuesto!</strong> Esa es nuestra especialidad. Tienes más de 20 colores disponibles en PLA, y podemos diseñar desde cero cualquier pieza que imagines. Solo mándanos una foto, dibujo o descríbenos tu idea y la hacemos realidad.</p>
+        <summary>¿Puedo enviar mi propio archivo 3D o solo una foto/idea?</summary>
+        <p><strong>¡Ambas opciones!</strong> Si ya tienes tu archivo en formato STL, OBJ o 3MF, lo cotizamos de inmediato. Si solo tienes una foto, un boceto o la pieza rota en la mano, te ayudamos a modelarla.</p>
       </details>
       <details class="faq-item">
-        <summary>¿Qué formas de pago aceptan?</summary>
-        <p>Aceptamos <strong>pago móvil, transferencias bancarias (Bs y USD), Zelle, PayPal y Binance</strong>. Para clientes en Caracas también aceptamos efectivo. El pago se realiza al confirmar el pedido, antes de iniciar la impresión.</p>
+        <summary>¿Qué métodos de pago aceptan?</summary>
+        <p>Aceptamos <strong>Pago Móvil, transferencias bancarias en Bolívares, divisas en efectivo (en Margarita), Binance (USDT) y billeteras digitales</strong>.</p>
       </details>
       <details class="faq-item">
-        <summary>¿Las piezas son resistentes al agua y al sol?</summary>
-        <p>El <strong>PLA</strong> no es ideal para exteriores (se deforma con mucho sol). Si tu pieza va al exterior, te recomendamos <strong>PETG o ABS</strong> que aguantan mejor. Para macetas o piezas que tocan agua, aplicamos un sellador protector. Consúltanos y te orientamos.</p>
-      </details>
-      <details class="faq-item">
-        <summary>¿Hacen descuentos por cantidad?</summary>
-        <p><strong>Sí.</strong> A partir de 5 piezas iguales aplicamos 10% de descuento. Para 10 o más, 15%. Si necesitas producción en serie (más de 20 unidades), te hacemos una cotización especial.</p>
-      </details>
-      <details class="faq-item">
-        <summary>¿Puedo ver la pieza antes de pagar?</summary>
-        <p><strong>Sí.</strong> Para piezas personalizadas, te enviamos por WhatsApp un render 3D o foto del diseño para tu aprobación antes de imprimir. Solo iniciamos la impresión cuando estás 100% conforme con el diseño.</p>
-      </details>
-      <details class="faq-item">
-        <summary>¿Tienen garantía?</summary>
-        <p><strong>Sí, todos nuestros productos tienen garantía de 7 días</strong> por defectos de fabricación. Si tu pieza llega dañada o con algún defecto, la reemplazamos sin costo. La garantía no cubre mal uso ni exposición incorrecta.</p>
-      </details>
-      <details class="faq-item">
-        <summary>¿Puedo llevar mi propio modelo STL?</summary>
-        <p><strong>¡Por supuesto!</strong> Si tienes un archivo STL, OBJ o 3MF, mándanoslo por WhatsApp y lo imprimimos. Te damos el presupuesto según tiempo de impresión y material. También podemos modelar la pieza si solo tienes una idea o foto.</p>
+        <summary>¿Hacen descuentos por pedidos al mayor o para empresas?</summary>
+        <p><strong>Sí.</strong> Ofrecemos precios especiales por volumen para llaveros corporativos, recuerdos de eventos, etiquetas NFC para negocios y lotes de piezas técnicas.</p>
       </details>
     </div>
   </div>
@@ -1248,11 +1230,11 @@ footer ul li a:hover{color:var(--orange-light)}
 <section style="background:var(--bg)">
   <div class="container">
     <div class="cta-band">
-      <h2>¿Tienes una idea en mente?</h2>
-      <p>Cuéntanos qué necesitas y te enviamos un presupuesto sin compromiso en minutos. Tu próxima pieza favorita está a un mensaje de distancia.</p>
+      <h2>¿Tienes una idea o necesitas una pieza?</h2>
+      <p>Escríbenos directamente por WhatsApp y te asesoramos sin compromiso. Cotizamos tu proyecto en minutos.</p>
       <div class="actions">
-        <a class="btn btn-white" href="#" id="ctaWhatsApp">💬 WhatsApp directo</a>
-        <a class="btn btn-ghost-w" href="#catalogo">🎨 Ver catálogo</a>
+        <a class="btn btn-white" href="#" id="ctaWhatsApp" target="_blank" rel="noopener">💬 Escribir por WhatsApp</a>
+        <a class="btn btn-ghost-w" href="catalogo-creaciones-myd.pdf" id="ctaPdfBtn" download>📄 Descargar Catálogo PDF</a>
       </div>
     </div>
   </div>
@@ -1264,67 +1246,68 @@ footer ul li a:hover{color:var(--orange-light)}
     <div class="sec-head">
       <span class="eyebrow">Contacto</span>
       <h2>Hablemos de tu proyecto</h2>
-      <p>Estamos aquí para ayudarte. Elige el canal que prefieras y te respondemos lo antes posible.</p>
+      <p>Elige el canal que prefieras para cotizar tu pieza o seguir nuestros trabajos diarios.</p>
     </div>
     <div class="contact-grid">
       <div class="contact-card">
-        <h3>Información de contacto</h3>
-        <p class="sub">Datos directos para que me escribas cuando quieras</p>
+        <h3>Información directa</h3>
+        <p class="sub">Atención rápida para consultas y presupuestos</p>
         <div class="contact-row">
           <div class="ico">📱</div>
           <div class="info">
             <b>Teléfono</b>
-            <small><a href="tel:+584123456789" id="telLink">+58 412-3456789</a> · Llamadas y mensajes</small>
+            <small><a href="tel:+584248591670" id="telLink">+58 424-8591670</a> · Llamadas y mensajes</small>
           </div>
         </div>
         <div class="contact-row">
           <div class="ico">💬</div>
           <div class="info">
-            <b>WhatsApp Business</b>
-            <small><a href="#" id="waLink">+58 412-3456789</a> · Respuesta en minutos</small>
+            <b>WhatsApp</b>
+            <small><a href="#" id="waLink" target="_blank" rel="noopener">+58 424-8591670</a> · Cotizaciones rápidas</small>
           </div>
         </div>
         <div class="contact-row">
           <div class="ico">📧</div>
           <div class="info">
-            <b>Email</b>
-            <small><a href="mailto:contacto@creacionesmyd.com" id="emailLink">contacto@creacionesmyd.com</a> · Escribenos</small>
+            <b>Correo electrónico</b>
+            <small><a href="mailto:creacionesmyd6972@gmail.com" id="emailLink">creacionesmyd6972@gmail.com</a></small>
           </div>
         </div>
         <div class="contact-row">
           <div class="ico">📍</div>
           <div class="info">
             <b>Ubicación</b>
-            <small id="ubicacionTxt">Caracas, Venezuela · Envíos a todo el país</small>
+            <small id="ubicacionTxt">Isla de Margarita, Nueva Esparta · Envíos a toda Venezuela</small>
           </div>
         </div>
         <div class="contact-row">
           <div class="ico">🕒</div>
           <div class="info">
-            <b>Horarios</b>
+            <b>Horario de atención</b>
             <small id="horariosTxt">Lun a Vie: 9am - 6pm · Sáb: 9am - 2pm</small>
           </div>
         </div>
       </div>
+
       <div class="social-card">
         <h3>Síguenos en redes</h3>
-        <p class="sub">Mira nuestros últimos proyectos, promos y detrás de cámaras</p>
+        <p class="sub">Mira nuestras impresiones en tiempo real, videos del taller y novedades</p>
         <div class="social-grid">
           <a class="social-btn" href="#" id="igLink" target="_blank" rel="noopener">
             <span class="ico">📸</span>
-            <div>Instagram<small id="igNameTxt">@creaciones.myd</small></div>
-          </a>
-          <a class="social-btn" href="#" id="fbLink" target="_blank" rel="noopener">
-            <span class="ico">👍</span>
-            <div>Facebook<small id="fbNameTxt">Creaciones MyD</small></div>
+            <div>Instagram<small id="igNameTxt">@creacionesmyd_</small></div>
           </a>
           <a class="social-btn" href="#" id="tkLink" target="_blank" rel="noopener">
             <span class="ico">🎵</span>
-            <div>TikTok<small id="tkNameTxt">@creaciones.myd</small></div>
+            <div>TikTok<small id="tkNameTxt">@creacionesmyd7</small></div>
           </a>
           <a class="social-btn" href="#" id="waSocialLink" target="_blank" rel="noopener">
             <span class="ico">💬</span>
             <div>WhatsApp<small>Chat directo</small></div>
+          </a>
+          <a class="social-btn" href="#" id="fbLink" target="_blank" rel="noopener" style="display:none">
+            <span class="ico">👍</span>
+            <div>Facebook<small id="fbNameTxt">Creaciones MyD</small></div>
           </a>
         </div>
       </div>
@@ -1340,60 +1323,58 @@ footer ul li a:hover{color:var(--orange-light)}
         <img src="logo-512.png" alt="Creaciones MyD">
         <div>
           <b>Creaciones MyD</b>
-          <small>Diseño & Innovación</small>
+          <small>Diseño & Innovación 3D</small>
         </div>
       </div>
-      <p>Emprendimiento venezolano dedicado a la impresión 3D FDM y diseño personalizado. Convertimos tus ideas en piezas tangibles con calidad, creatividad y amor por el detalle.</p>
+      <p>Taller de impresión 3D FDM y diseño personalizado en Isla de Margarita. Piezas únicas, regalos, tecnología NFC y soluciones técnicas a medida para toda Venezuela.</p>
     </div>
     <div>
       <h4>Servicios</h4>
       <ul>
-        <li><a href="#servicios">Impresión 3D FDM</a></li>
-        <li><a href="#servicios">Piezas personalizadas</a></li>
-        <li><a href="#servicios">Repuestos y prototipos</a></li>
-        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#servicios">Personalizados y regalos</a></li>
+        <li><a href="#servicios">Piezas técnicas y repuestos</a></li>
+        <li><a href="#servicios">Automotriz y hogar</a></li>
+        <li><a href="#catalogo">Catálogo destacado</a></li>
       </ul>
     </div>
     <div>
-      <h4>Empresa</h4>
+      <h4>Explorar</h4>
       <ul>
-        <li><a href="#sobre">Sobre nosotros</a></li>
-        <li><a href="#testimonios">Opiniones</a></li>
-        <li><a href="#faq">Preguntas frecuentes</a></li>
+        <li><a href="#taller">En el taller</a></li>
         <li><a href="#proceso">Cómo trabajamos</a></li>
-        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#sobre">Sobre nosotros</a></li>
+        <li><a href="#faq">Preguntas frecuentes</a></li>
       </ul>
     </div>
     <div>
       <h4>Contacto</h4>
       <ul>
-        <li><a href="tel:+584123456789" id="footTelLink">📱 +58 412-3456789</a></li>
-        <li><a href="#" id="footWaLink2">💬 WhatsApp</a></li>
-        <li><a href="#" id="footIgLink" target="_blank">📸 Instagram</a></li>
-        <li><a href="#" id="footFbLink" target="_blank">👍 Facebook</a></li>
+        <li><a href="tel:+584248591670" id="footTelLink">📱 +58 424-8591670</a></li>
+        <li><a href="#" id="footWaLink" target="_blank" rel="noopener">💬 WhatsApp directo</a></li>
+        <li><a href="#" id="footIgLink" target="_blank" rel="noopener">📸 Instagram</a></li>
+        <li><a href="#" id="footTkLink" target="_blank" rel="noopener">🎵 TikTok</a></li>
       </ul>
     </div>
   </div>
   <div class="foot-bottom">
     <span>© 2026 Creaciones MyD · Todos los derechos reservados</span>
-    <span>Hecho con 💚 en Venezuela · <a href="#contacto">Contáctanos</a></span>
+    <span>Isla de Margarita, Venezuela · <a href="#contacto">Contáctanos</a></span>
   </div>
 </footer>
 
 <!-- BOTÓN FLOTANTE WHATSAPP -->
 <a class="wa-float" href="#" id="waFloat" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
 
-<script>
-// === CONFIGURACIÓN: estos datos vienen del <script> arriba ===
-var cfg = window.MYD || {
-  telefono:'+58 424-8591670',telefonoLink:'584248591670',
-  whatsapp:'584248591670',email:'contacto@creacionesmyd.com',
-  instagram:'creaciones.myd',facebook:'creaciones.myd',tiktok:'creaciones.myd',
-  direccion:'Caracas, Venezuela',horarios:'Lun a Vie: 9am - 6pm'
-};
+<!-- MODAL DE DETALLE DE PRODUCTO -->
+<div class="pmodal-overlay" id="productModal">
+  <div class="pmodal"></div>
+</div>
 
-// === Aplicar datos a todos los elementos ===
-// Usamos una función helper que no falla si el elemento no existe
+<script>
+var cfg = window.MYD || {};
+var productos = window.MYD_PRODUCTOS || [];
+var tallerItems = window.MYD_TALLER || [];
+
 function setHref(id, url) {
   var el = document.getElementById(id);
   if (el) el.href = url;
@@ -1403,50 +1384,55 @@ function setText(id, txt) {
   if (el) el.textContent = txt;
 }
 
-var waMsg = 'https://wa.me/' + cfg.whatsapp + '?text=' + encodeURIComponent('¡Hola Creaciones MyD! 👋 Vi su página web y quiero hacer una consulta sobre impresión 3D.');
-setHref('navConsultar', waMsg);
-setHref('heroConsultar', waMsg);
-setHref('ctaWhatsApp', waMsg);
-setHref('waLink', waMsg);
-setHref('waSocialLink', waMsg);
-setHref('waFloat', waMsg);
-setHref('footWaLink', waMsg);
-setHref('footWaLink2', waMsg);
+// Enlaces de WhatsApp
+var waGeneral = 'https://wa.me/' + cfg.whatsapp + '?text=' + encodeURIComponent('¡Hola Creaciones MyD! 👋 Revisé su página web y me gustaría consultar sobre una impresión 3D.');
+['navConsultar','ctaWhatsApp','waLink','waSocialLink','waFloat','footWaLink'].forEach(function(id){
+  setHref(id, waGeneral);
+});
 
-// Teléfono
+// Enlaces del PDF
+if (cfg.catalogoPDF) {
+  ['heroPdfBtn','catPdfBtn','ctaPdfBtn'].forEach(function(id){
+    setHref(id, cfg.catalogoPDF);
+  });
+}
+
+// Teléfono, correo y ubicación
 var telHref = 'tel:+' + cfg.telefonoLink;
 setHref('telLink', telHref);
 setText('telLink', cfg.telefono);
 setHref('footTelLink', telHref);
 setText('footTelLink', '📱 ' + cfg.telefono);
-
-// Email
 setHref('emailLink', 'mailto:' + cfg.email);
 setText('emailLink', cfg.email);
-
-// Ubicación y horarios (texto dinámico)
-setText('ubicacionTxt', cfg.direccion + ' · Envíos a todo el país');
+setText('ubicacionTxt', cfg.direccion + ' · Envíos a toda Venezuela');
 setText('horariosTxt', cfg.horarios);
 
-// Redes sociales - actualizar enlaces Y los nombres mostrados
+// Redes sociales
 setHref('igLink', 'https://instagram.com/' + cfg.instagram);
 setText('igNameTxt', '@' + cfg.instagram);
-setHref('fbLink', 'https://facebook.com/' + cfg.facebook);
-setText('fbNameTxt', cfg.facebook);
+setHref('footIgLink', 'https://instagram.com/' + cfg.instagram);
+
 setHref('tkLink', 'https://tiktok.com/@' + cfg.tiktok);
 setText('tkNameTxt', '@' + cfg.tiktok);
-setHref('footIgLink', 'https://instagram.com/' + cfg.instagram);
-setHref('footFbLink', 'https://facebook.com/' + cfg.facebook);
+setHref('footTkLink', 'https://tiktok.com/@' + cfg.tiktok);
 
-// === NAVBAR scroll ===
+// Mostrar Facebook automáticamente si agregas tu usuario arriba
+if (cfg.facebook && cfg.facebook.trim() !== '') {
+  var fbBtn = document.getElementById('fbLink');
+  if (fbBtn) {
+    fbBtn.style.display = 'flex';
+    fbBtn.href = 'https://facebook.com/' + cfg.facebook.trim();
+    setText('fbNameTxt', cfg.facebook.trim());
+  }
+}
+
+// Navbar scroll y menú móvil
 window.addEventListener('scroll', function() {
   var nav = document.getElementById('nav');
-  if (!nav) return;
-  if (window.scrollY > 20) nav.classList.add('scrolled');
-  else nav.classList.remove('scrolled');
+  if (nav) nav.classList.toggle('scrolled', window.scrollY > 20);
 });
 
-// === BURGER MENU ===
 var burger = document.getElementById('burger');
 var navLinks = document.getElementById('navLinks');
 if (burger && navLinks) {
@@ -1460,283 +1446,124 @@ if (burger && navLinks) {
   });
 }
 
-// === PRODUCTOS (catálogo) ===
-// === CÓMO AGREGAR MÁS PRODUCTOS ===
-// Solo copia una línea y cambia los valores.
-// - img: nombre del archivo en la carpeta "empresa/img/"
-// - cat: llaveros | figuras | tendencias | religion | decoracion | utilidad
-// - tag: '' (vacío) | 'hot' | 'new'
-// - price: precio en USD (sin símbolo)
-// - old: precio anterior (para mostrar oferta) o '' si no hay
-// Para fotos: sube el archivo a la carpeta "empresa/img/" en GitHub
-// y coloca aquí el nombre exacto. Recomendado 600x600px JPG.
-var products = [
-  // === LLAVEROS ===
-  {cat:'llaveros', tag:'hot', tagTxt:'Top ventas', img:'img/llavero_1.jpg', name:'Llavero Gecko Flexible', desc:'Llavero gecko articulado en colores vibrantes. Se mueve como vivo. Perfecto para regalar.', price:0, old:0},
-  {cat:'llaveros', tag:'', tagTxt:'', img:'img/llavero_2.jpg', name:'Llavero Personalizado', desc:'Llavero con tu nombre o el de quien quieras. Multi-color PLA de alta calidad.', price:0, old:''},
-  {cat:'llaveros', tag:'new', tagTxt:'Pack ahorro', img:'img/llavero_3.jpg', name:'Set 3 Llaveros Nombres', desc:'Pack de 3 llaveros con nombres personalizados. Ideal para familias o equipos.', price:00, old:00},
-  // === FIGURAS ARTICULADAS (Dragones) ===
-  {cat:'figuras', tag:'hot', tagTxt:'Top ventas', img:'img/dragon_1.jpg', name:'Dragón Articulado Láser', desc:'Dragón totalmente articulado en acabado láser verde y morado. Cuerpo flexible.', price:1, old:0.50},
-  {cat:'figuras', tag:'new', tagTxt:'Pack especial', img:'img/dragon_2.jpg', name:'Set 4 Dragones Articulados', desc:'Set de 4 dragones con escamas degradadas. Colección completa para regalar.', price:00, old:00},
-  {cat:'figuras', tag:'', tagTxt:'', img:'img/dragon_3.jpg', name:'Dinosaurio Articulado Rosa', desc:'Dinosaurio articulado en rosa con detalles morados. Perfecto para niños y colección.', price:15, old:''},
-  // === TENDENCIAS (Grogu/Baby Yoda) ===
-  {cat:'tendencias', tag:'hot', tagTxt:'Trending', img:'img/tendencia_1.jpg', name:'Grogu Gris Coleccionable', desc:'Figura de Grogu (Baby Yoda) en acabado gris premium. Para fans de Star Wars.', price:22, old:30},
-  {cat:'tendencias', tag:'new', tagTxt:'Nuevo', img:'img/tendencia_2.jpg', name:'Grogu Display Premium', desc:'Modelo detallado de Grogu con base. Pieza de colección de alta resolución.', price:28, old:''},
-  {cat:'tendencias', tag:'', tagTxt:'', img:'img/tendencia_3.jpg', name:'Grogu con Base Grabada', desc:'Grogu en pose con base personalizada. Perfecto para regalar a fans.', price:25, old:32},
-  // === RELIGIOSAS ===
-  {cat:'religion', tag:'hot', tagTxt:'Devocional', img:'img/religion_1.jpg', name:'Virgen María Rosa', desc:'Efigie de la Virgen María en color rosa premium. Detalle artístico excepcional.', price:35, old:45},
-  {cat:'religion', tag:'', tagTxt:'', img:'img/religion_2.jpg', name:'Virgen Mármol Clásica', desc:'Estatua con acabado mármol clásico. Detalle del velo con textura realista.', price:42, old:''},
-  {cat:'religion', tag:'new', tagTxt:'Especial', img:'img/religion_3.jpg', name:'Virgen de Guadalupe Dorada', desc:'Virgen de Guadalupe en acabado dorado brillante. Manos en oración. Para hogar o altar.', price:38, old:50},
-  // === MACETAS Y DECORACIÓN ===
-  {cat:'decoracion', tag:'hot', tagTxt:'Top ventas', img:'img/maceta_1.jpg', name:'Maceta Geométrica Beige', desc:'Maceta de pared con diseño geométrico. Incluye suculenta. Estilo minimalista.', price:14, old:20},
-  {cat:'decoracion', tag:'', tagTxt:'', img:'img/maceta_2.jpg', name:'Maceta Geométrica Clásica', desc:'Maceta con patrón geométrico en beige. Perfecta para suculentas y cactus.', price:12, old:''},
-  {cat:'decoracion', tag:'new', tagTxt:'Premium', img:'img/maceta_3.jpg', name:'Maceta Facetada Negra', desc:'Maceta con diseño facetado en negro. Estructura compleja y elegante.', price:16, old:22},
-  // === HOGAR / UTILIDAD ===
-  {cat:'utilidad', tag:'hot', tagTxt:'Top ventas', img:'img/hogar_1.jpg', name:'Organizador 2 Niveles', desc:'Organizador de escritorio de 2 niveles. Para papelería y herramientas pequeñas.', price:20, old:28},
-  {cat:'utilidad', tag:'', tagTxt:'', img:'img/hogar_2.jpg', name:'Portalápices Morado', desc:'Portalápices en color morado premium con bandeja. Para tu escritorio creativo.', price:11, old:''},
-  {cat:'utilidad', tag:'new', tagTxt:'Nuevo', img:'img/hogar_3.jpg', name:'Organizador Blanco y Negro', desc:'Organizador multifunción con compartimentos. Para lapiceros, notas y accesorios.', price:15, old:20},
-
-  // === PRODUCTOS EXTRA (sin foto, usan emoji como placeholder) ===
-  // Para reemplazar: solo cambia el "img" por la ruta de tu foto
-  // Ejemplo: img:'img/mi_producto.jpg'
-  {cat:'llaveros', tag:'hot', tagTxt:'Top ventas', img:'emoji:🦄', name:'Llavero Unicornio', desc:'Llavero mágico con cuerno brillante. Disponible en pastel y arcoíris. Para soñar.', price:7, old:10},
-  {cat:'llaveros', tag:'new', tagTxt:'Nuevo', img:'emoji:❤️', name:'Llavero Corazón Pareja', desc:'Set de 2 llaveros corazón con nombres. Mitades que se unen. Para parejas y amigos.', price:10, old:14},
-  {cat:'llaveros', tag:'', tagTxt:'', img:'emoji:🌸', name:'Llavero Flor Premium', desc:'Llavero con flor detallada en PLA silk. Pétalos flexibles. Disponible en 6 colores.', price:6, old:''},
-  {cat:'figuras', tag:'hot', tagTxt:'Trending', img:'emoji:🦖', name:'T-Rex Articulado', desc:'T-Rex totalmente articulado en una sola pieza. Cuerpo flexible. Color a elección.', price:20, old:28},
-  {cat:'figuras', tag:'new', tagTxt:'Nuevo', img:'emoji:🐈', name:'Gato Articulado', desc:'Gato articulado que mueve su cuerpo como real. Acabado silk. Disponible en 5 colores.', price:18, old:''},
-  {cat:'figuras', tag:'', tagTxt:'', img:'emoji:🦋', name:'Mariposa Articulada', desc:'Mariposa con alas flexibles que se mueven. Decorativa y coleccionable.', price:14, old:20},
-  {cat:'tendencias', tag:'hot', tagTxt:'Trending', img:'emoji:🤖', name:'Robot Mini Coleccionable', desc:'Robot articulado estilo retro. Varios modelos disponibles. Para coleccionistas.', price:16, old:''},
-  {cat:'tendencias', tag:'new', tagTxt:'Nuevo', img:'emoji:👾', name:'Alien Pixelado', desc:'Figura retro de alien estilo videojuego. Para fans de la cultura pop y gaming.', price:13, old:18},
-  {cat:'religion', tag:'hot', tagTxt:'Devocional', img:'emoji:✝️', name:'Cruz Cristo Premium', desc:'Cruz decorativa con detalle de Cristo. Acabado mate. Para hogar, altar o regalo.', price:25, old:32},
-  {cat:'religion', tag:'', tagTxt:'', img:'emoji:👼', name:'Ángel Guardián', desc:'Figura de ángel guardián con alas detalladas. Ideal para habitación infantil o regalo.', price:28, old:''},
-  {cat:'decoracion', tag:'new', tagTxt:'Nuevo', img:'emoji:🪴', name:'Maceta Groot', desc:'Maceta con forma de Groot sosteniendo tu planta. Diseño divertido y detallado.', price:18, old:25},
-  {cat:'decoracion', tag:'hot', tagTxt:'Top ventas', img:'emoji:🌙', name:'Lampara Luna LED', desc:'Lámpara con forma de luna y luz LED cálida. Perfecta para habitaciones y regalo.', price:24, old:30},
-  {cat:'utilidad', tag:'new', tagTxt:'Nuevo', img:'emoji:☕', name:'Posavasos Set 4', desc:'Set de 4 posavasos con diseño único. Protege tus muebles con estilo. Regalo ideal.', price:14, old:20},
-  {cat:'utilidad', tag:'', tagTxt:'', img:'emoji:📱', name:'Soporte Celular Plegable', desc:'Soporte universal para celular. Plegable y portable. Para videollamadas y series.', price:8, old:''}
-];
-
+// Renderizar Catálogo
 function renderProducts(filter) {
-  var html = '';
-  var filtered = filter === 'all' ? products : products.filter(function(p){return p.cat === filter});
+  var grid = document.getElementById('productsGrid');
+  if (!grid) return;
+  var filtered = filter === 'all' ? productos : productos.filter(function(p){ return p.cat === filter; });
   if (filtered.length === 0) {
-    html = '<p style="grid-column:1/-1;text-align:center;color:var(--mut);padding:40px">No hay productos en esta categoría todavía.</p>';
+    grid.innerHTML = '<p style="grid-column:1/-1;text-align:center;color:var(--mut);padding:32px">Pronto agregaremos más piezas en esta categoría.</p>';
+    return;
   }
+  var html = '';
   filtered.forEach(function(p) {
-    var oldPrice = p.old ? '<small>$' + p.old + '</small>' : '';
+    var idx = productos.indexOf(p);
     var tagHtml = p.tag ? '<span class="tag ' + p.tag + '">' + p.tagTxt + '</span>' : '';
-    var productIdx = products.indexOf(p);
-    // Detectar si el producto usa emoji (placeholder) o imagen real
-    var imgHtml;
-    if (p.img.indexOf('emoji:') === 0) {
-      var emoji = p.img.substring(6);
-      imgHtml = '<span class="emoji">' + emoji + '</span>';
+    var priceHtml = '';
+    if (p.price && p.price > 0) {
+      var oldHtml = p.old ? '<small>$' + p.old + '</small>' : '';
+      priceHtml = '<span class="price">' + oldHtml + '$' + p.price + ' USD</span>';
     } else {
-      imgHtml = '<img src="' + p.img + '" alt="' + p.name + '" loading="lazy">';
+      priceHtml = '<span class="price custom-price">Cotizar a medida</span>';
     }
-    html += '<div class="pcard" onclick="openProductModal(' + productIdx + ')" style="cursor:pointer">' +
-              '<div class="img">' + tagHtml + imgHtml + '</div>' +
+    html += '<div class="pcard" onclick="openProductModal(' + idx + ')">' +
+              '<div class="img">' + tagHtml + '<img src="' + p.img + '" alt="' + p.name + '" loading="lazy"></div>' +
               '<div class="body">' +
                 '<h3>' + p.name + '</h3>' +
                 '<p class="desc">' + p.desc + '</p>' +
-                '<div class="price-row"><span class="price">' + oldPrice + '$' + p.price + '</span></div>' +
-                '<button class="btn-consultar" type="button">💬 Ver detalle</button>' +
+                '<div class="price-row">' + priceHtml + '</div>' +
+                '<button class="btn-consultar" type="button">💬 Ver y consultar</button>' +
               '</div>' +
             '</div>';
   });
-  document.getElementById('productsGrid').innerHTML = html;
+  grid.innerHTML = html;
 }
 
-// Filtros del catálogo
 document.querySelectorAll('.chip').forEach(function(chip) {
   chip.addEventListener('click', function() {
-    document.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active')});
+    document.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
     chip.classList.add('active');
     renderProducts(chip.dataset.cat);
-    // Re-aplicar animación a los nuevos productos
-    setTimeout(setupScrollAnimation, 30);
   });
 });
 
-// Render inicial - protegido por try/catch para que no rompa el resto
-try {
-  renderProducts('all');
-  // Aplicar animación a los productos iniciales
-  setTimeout(setupScrollAnimation, 50);
-} catch(e) {
-  console.error('Error al renderizar productos:', e);
-}
+renderProducts('all');
 
-// Animación de aparición al hacer scroll
-// IMPORTANTE: Esta función se ejecuta DESPUÉS de renderProducts
-// para que observe las tarjetas ya creadas
-function setupScrollAnimation() {
-  if (!('IntersectionObserver' in window)) return;
-  var io = new IntersectionObserver(function(entries) {
-    entries.forEach(function(e) {
-      if (e.isIntersecting) {
-        e.target.style.opacity = '1';
-        e.target.style.transform = 'translateY(0)';
-        io.unobserve(e.target);
-      }
-    });
-  }, {threshold: 0.1});
-  document.querySelectorAll('.scard, .pcard, .step, .wcard, .tcard').forEach(function(el) {
-    el.style.opacity = '0';
-    el.style.transform = 'translateY(20px)';
-    el.style.transition = 'opacity .5s, transform .5s';
-    io.observe(el);
+// Renderizar Vitrina "En el Taller" (Fotos y Videos cortos)
+function renderTaller() {
+  var grid = document.getElementById('tallerGrid');
+  if (!grid) return;
+  var html = '';
+  tallerItems.forEach(function(item) {
+    var mediaHtml = '';
+    var badgeClass = 'taller-badge';
+    if (item.tipo === 'video') {
+      mediaHtml = '<video src="' + item.archivo + '" autoplay muted loop playsinline></video>';
+      badgeClass += ' video-badge';
+    } else {
+      mediaHtml = '<img src="' + item.archivo + '" alt="' + item.titulo + '" loading="lazy">';
+    }
+    html += '<div class="taller-card">' +
+              mediaHtml +
+              '<div class="taller-overlay">' +
+                '<span class="' + badgeClass + '">' + (item.tipo === 'video' ? '▶ ' : '') + item.tag + '</span>' +
+                '<div class="taller-info"><b>' + item.titulo + '</b></div>' +
+              '</div>' +
+            '</div>';
   });
+  grid.innerHTML = html;
 }
+renderTaller();
 
-// Re-ejecutar la animación después de renderizar productos
-// (le damos 50ms para que el DOM se actualice)
-setTimeout(setupScrollAnimation, 50);
-
-// === MODAL DE DETALLE DE PRODUCTO ===
-var currentProduct = null;
-var currentCarruselIdx = 0;
-
+// Modal de Producto
 function openProductModal(idx) {
-  var p = products[idx];
+  var p = productos[idx];
   if (!p) return;
-  currentProduct = p;
-  currentCarruselIdx = 0;
-  
-  // Generar array de imágenes (hasta 5)
-  // Si el producto tiene img real, usar esa. Si tiene emoji, generar 3 variantes con emoji.
-  var imagenes = [];
-  if (p.img && p.img.indexOf('emoji:') === 0) {
-    // Producto con emoji: mostrar 3 fotos con el mismo emoji
-    var emoji = p.img.substring(6);
-    imagenes = [{type:'emoji', val:emoji}, {type:'emoji', val:emoji}, {type:'emoji', val:emoji}];
-  } else if (p.img) {
-    // Producto con foto real: usar la foto (y duplicar como placeholder para demo del carrusel)
-    imagenes = [{type:'img', val:p.img}];
-    // Si quieres agregar más fotos después, agrégalas aquí al array
-  }
-  
-  // Construir HTML del carrusel
-  var carruselHtml = '<div class="carrusel-wrap">';
-  carruselHtml += '<div class="carrusel-track" id="carruselTrack">';
-  imagenes.forEach(function(im, i) {
-    var content = im.type === 'emoji' ? '<span class="emoji">' + im.val + '</span>' : '<img src="' + im.val + '" alt="' + p.name + '">';
-    carruselHtml += '<div class="carrusel-slide">' + content + '</div>';
-  });
-  carruselHtml += '</div>';
-  if (imagenes.length > 1) {
-    carruselHtml += '<button class="carrusel-btn prev" onclick="carruselNav(-1)">‹</button>';
-    carruselHtml += '<button class="carrusel-btn next" onclick="carruselNav(1)">›</button>';
-    carruselHtml += '<div class="carrusel-counter"><span id="carrCount">1</span>/' + imagenes.length + '</div>';
-  }
-  carruselHtml += '</div>';
-  if (imagenes.length > 1) {
-    carruselHtml += '<div class="carrusel-dots" id="carruselDots">';
-    imagenes.forEach(function(im, i) {
-      carruselHtml += '<div class="carrusel-dot' + (i === 0 ? ' active' : '') + '" onclick="carruselGoTo(' + i + ')"></div>';
-    });
-    carruselHtml += '</div>';
-  }
-  
-  // Badge
+
   var tagHtml = '';
   if (p.tag === 'hot') tagHtml = '<span class="pmodal-tag hot">🔥 ' + p.tagTxt + '</span>';
   else if (p.tag === 'new') tagHtml = '<span class="pmodal-tag new">✨ ' + p.tagTxt + '</span>';
-  
-  // Precio
-  var priceHtml = '<div class="pmodal-price-big">';
-  if (p.old) priceHtml += '<small>$' + p.old + '</small>';
-  priceHtml += '$' + p.price + ' USD</div>';
-  
-  // WhatsApp link
-  var waProduct = 'https://wa.me/' + cfg.whatsapp + '?text=' + encodeURIComponent('¡Hola! 👋 Vi en su catálogo el producto "' + p.name + '" ($' + p.price + ' USD) y quiero más información.');
-  
-  // Features
-  var featuresHtml = '<div class="pmodal-features">';
-  featuresHtml += '<span class="pmodal-feature">🎨 Impresión 3D FDM</span>';
-  featuresHtml += '<span class="pmodal-feature">📦 Envío a todo el país</span>';
-  featuresHtml += '<span class="pmodal-feature">🎨 Personalizable</span>';
-  featuresHtml += '<span class="pmodal-feature">⚡ Entrega 24-72h</span>';
-  featuresHtml += '</div>';
-  
-  // Construir modal
+
+  var priceHtml = (p.price && p.price > 0)
+    ? '<div class="pmodal-price-big">$' + p.price + ' USD</div>'
+    : '<div class="pmodal-price-big custom">Precio según tamaño y material</div>';
+
+  var textoPrecio = (p.price && p.price > 0) ? ' ($' + p.price + ' USD)' : '';
+  var waProduct = 'https://wa.me/' + cfg.whatsapp + '?text=' + encodeURIComponent('¡Hola Creaciones MyD! 👋 Revisé su página web y me gustaría saber más sobre: "' + p.name + '"' + textoPrecio + '.');
+
   var modal = document.getElementById('productModal');
-  modal.querySelector('.pmodal').innerHTML = 
+  modal.querySelector('.pmodal').innerHTML =
     '<button class="pmodal-close" onclick="closeProductModal()">✕</button>' +
-    carruselHtml +
+    '<img class="pmodal-img" src="' + p.img + '" alt="' + p.name + '">' +
     '<div class="pmodal-body">' +
       tagHtml +
       '<h2>' + p.name + '</h2>' +
       priceHtml +
       '<p class="pmodal-desc">' + p.desc + '</p>' +
-      featuresHtml +
+      '<div class="pmodal-features">' +
+        '<span class="pmodal-feature">🖨️ Impresión 3D FDM</span>' +
+        '<span class="pmodal-feature">🎨 Colores personalizables</span>' +
+        '<span class="pmodal-feature">🇻🇪 Envíos a toda Venezuela</span>' +
+      '</div>' +
       '<div class="pmodal-actions">' +
-        '<a class="btn btn-warm" href="' + waProduct + '" target="_blank" rel="noopener">💬 Consultar por WhatsApp</a>' +
-        '<button class="btn btn-primary" onclick="cerrarOverlayProductModal()">Seguir viendo</button>' +
+        '<a class="btn btn-warm" href="' + waProduct + '" target="_blank" rel="noopener">💬 Pedir por WhatsApp</a>' +
+        '<button class="btn btn-primary" type="button" onclick="closeProductModal()">Seguir viendo</button>' +
       '</div>' +
     '</div>';
-  
+
   modal.classList.add('show');
   document.body.style.overflow = 'hidden';
-  
-  // Configurar listener para scroll del carrusel
-  if (imagenes.length > 1) {
-    var track = document.getElementById('carruselTrack');
-    if (track) {
-      track.addEventListener('scroll', function() {
-        var slideWidth = track.offsetWidth;
-        var idx = Math.round(track.scrollLeft / slideWidth);
-        if (idx !== currentCarruselIdx) {
-          currentCarruselIdx = idx;
-          updateCarruselDots(idx);
-        }
-      });
-    }
-  }
-}
-
-function carruselNav(dir) {
-  var track = document.getElementById('carruselTrack');
-  if (!track) return;
-  var slideWidth = track.offsetWidth;
-  var maxScroll = track.scrollWidth - track.offsetWidth;
-  var newScroll = track.scrollLeft + (dir * slideWidth);
-  track.scrollTo({left: newScroll, behavior: 'smooth'});
-}
-
-function carruselGoTo(idx) {
-  var track = document.getElementById('carruselTrack');
-  if (!track) return;
-  var slideWidth = track.offsetWidth;
-  track.scrollTo({left: idx * slideWidth, behavior: 'smooth'});
-}
-
-function updateCarruselDots(idx) {
-  var dots = document.querySelectorAll('.carrusel-dot');
-  dots.forEach(function(d, i) { d.classList.toggle('active', i === idx); });
-  var counter = document.getElementById('carrCount');
-  if (counter) counter.textContent = idx + 1;
 }
 
 function closeProductModal() {
-  document.getElementById('productModal').classList.remove('show');
+  var modal = document.getElementById('productModal');
+  if (modal) modal.classList.remove('show');
   document.body.style.overflow = '';
 }
 
-function cerrarOverlayProductModal() {
-  closeProductModal();
-}
-
-// Cerrar modal al tocar fuera
 document.addEventListener('click', function(e) {
-  if (e.target.classList && e.target.classList.contains('pmodal-overlay')) {
-    closeProductModal();
-  }
+  if (e.target && e.target.id === 'productModal') closeProductModal();
 });
 </script>
-
-<!-- Modal de detalle de producto -->
-<div class="pmodal-overlay" id="productModal">
-  <div class="pmodal"></div>
-</div>
 </body>
 </html>
