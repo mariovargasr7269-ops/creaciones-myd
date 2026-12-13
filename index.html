@@ -884,18 +884,20 @@ footer ul li a:hover{color:var(--orange-light)}
   .nav .links.open a{padding:11px 14px;border-radius:10px;width:100%}
   .nav .burger{display:block}
 
-  /* Portada (Hero) ajustada sin espacios vacíos */
-  .hero{padding:92px 16px 86px}
-  .hero::before{height:55px}
-  .hero .badge{font-size:11.5px;padding:6px 12px;margin-bottom:14px}
-  .hero h1{font-size:29px;margin-bottom:12px}
-  .hero .lead{font-size:15.5px;margin-bottom:22px}
-  .hero .actions{flex-direction:column;width:100%;max-width:340px;margin:0 auto 26px}
-  .hero .actions .btn{width:100%;justify-content:center;padding:13px 20px}
-  .hero .stats{gap:18px;justify-content:space-around}
-  .hero .stat b{font-size:24px}
-  .hero .stat small{font-size:11px}
-  .hero .logo-circle{width:230px}
+  /* Portada (Hero) compacta para ver todo el encabezado y el logo completo de un vistazo */
+  .hero{padding:76px 14px 68px}
+  .hero::before{height:42px}
+  .hero-inner{gap:20px}
+  .hero .badge{font-size:11px;padding:5px 11px;margin-bottom:10px}
+  .hero h1{font-size:25px;line-height:1.14;margin-bottom:8px}
+  .hero .lead{font-size:13.8px;line-height:1.45;margin-bottom:16px}
+  .hero .actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;max-width:360px;margin:0 auto 18px}
+  .hero .actions .btn{width:100%;justify-content:center;padding:10px 10px;font-size:13px;border-radius:11px}
+  .hero .stats{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;max-width:320px;margin:0 auto}
+  .hero .stat b{font-size:20px}
+  .hero .stat small{font-size:10px}
+  .hero .logo-circle{width:185px}
+  .hero .logo-circle::before{inset:-11px}
 
   section{padding:56px 16px}
   .sec-head{margin-bottom:32px}
